@@ -5,7 +5,7 @@
  "environment": "dev",
  "environmentLabel": "Staging",
  "notice": "Testbetrieb: Diese Seite prüft zurzeit die Staging-Umgebung mit dem neuesten Stand, nicht den Live-Betrieb.",
- "generatedAt": "2026-12-14T22:22:01.340Z",
+ "generatedAt": "2026-12-14T22:27:02.234Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,7 +740,7 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 18,
+       "n": 19,
        "down": 0,
        "degraded": 0,
        "avgMs": 1061
@@ -836,6 +836,11 @@
        1797286921340,
        940,
        "u"
+      ],
+      [
+       1797287222234,
+       1077,
+       "u"
       ]
      ]
     },
@@ -845,7 +850,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -1567,10 +1572,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 18,
+       "n": 19,
        "down": 0,
        "degraded": 0,
-       "avgMs": 242
+       "avgMs": 247
       }
      ],
      "recent": [
@@ -1663,6 +1668,11 @@
        1797286921340,
        229,
        "u"
+      ],
+      [
+       1797287222234,
+       342,
+       "u"
       ]
      ]
     },
@@ -1672,7 +1682,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2394,10 +2404,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 18,
+       "n": 19,
        "down": 0,
        "degraded": 0,
-       "avgMs": 303
+       "avgMs": 300
       }
      ],
      "recent": [
@@ -2490,6 +2500,11 @@
        1797286921340,
        232,
        "u"
+      ],
+      [
+       1797287222234,
+       247,
+       "u"
       ]
      ]
     },
@@ -2499,7 +2514,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -3221,10 +3236,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 18,
+       "n": 19,
        "down": 0,
        "degraded": 0,
-       "avgMs": 216
+       "avgMs": 214
       }
      ],
      "recent": [
@@ -3317,6 +3332,11 @@
        1797286921340,
        171,
        "u"
+      ],
+      [
+       1797287222234,
+       178,
+       "u"
       ]
      ]
     }
@@ -3332,7 +3352,7 @@
      "description": "Web-App auf dem Verein-Host",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -4054,10 +4074,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 18,
+       "n": 19,
        "down": 0,
        "degraded": 0,
-       "avgMs": 645
+       "avgMs": 644
       }
      ],
      "recent": [
@@ -4150,6 +4170,11 @@
        1797286921340,
        530,
        "u"
+      ],
+      [
+       1797287222234,
+       626,
+       "u"
       ]
      ]
     },
@@ -4159,835 +4184,7 @@
      "description": "Weiterleitung vom Verein zum NEX-Konto",
      "status": "up",
      "since": "2026-12-14T21:11:25.607Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
-     "uptime": {
-      "day": 1,
-      "d30": 1,
-      "d90": 1
-     },
-     "days": [
-      {
-       "date": "2026-09-16",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-17",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-18",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-19",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-20",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-21",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-22",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-23",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-24",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-25",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-26",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-27",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-28",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-29",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-09-30",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-01",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-02",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-03",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-04",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-05",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-06",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-07",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-08",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-09",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-10",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-11",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-12",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-13",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-14",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-15",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-16",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-17",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-18",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-19",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-20",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-21",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-22",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-23",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-24",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-25",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-26",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-27",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-28",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-29",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-30",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-10-31",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-01",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-02",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-03",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-04",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-05",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-06",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-07",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-08",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-09",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-10",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-11",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-12",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-13",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-14",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-15",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-16",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-17",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-18",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-19",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-20",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-21",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-22",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-23",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-24",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-25",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-26",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-27",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-28",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-29",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-11-30",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-01",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-02",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-03",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-04",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-05",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-06",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-07",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-08",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-09",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-10",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-11",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-12",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-13",
-       "level": "none",
-       "n": 0,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": null
-      },
-      {
-       "date": "2026-12-14",
-       "level": "up",
-       "n": 17,
-       "down": 0,
-       "degraded": 0,
-       "avgMs": 200
-      }
-     ],
-     "recent": [
-      [
-       1797282685607,
-       276,
-       "u"
-      ],
-      [
-       1797282985600,
-       190,
-       "u"
-      ],
-      [
-       1797283004185,
-       164,
-       "u"
-      ],
-      [
-       1797283303623,
-       141,
-       "u"
-      ],
-      [
-       1797283322149,
-       139,
-       "u"
-      ],
-      [
-       1797283621398,
-       160,
-       "u"
-      ],
-      [
-       1797283921383,
-       341,
-       "u"
-      ],
-      [
-       1797284221503,
-       414,
-       "u"
-      ],
-      [
-       1797284522248,
-       146,
-       "u"
-      ],
-      [
-       1797284822141,
-       166,
-       "u"
-      ],
-      [
-       1797285121663,
-       137,
-       "u"
-      ],
-      [
-       1797285421922,
-       150,
-       "u"
-      ],
-      [
-       1797285721787,
-       147,
-       "u"
-      ],
-      [
-       1797286022041,
-       147,
-       "u"
-      ],
-      [
-       1797286322175,
-       139,
-       "u"
-      ],
-      [
-       1797286622212,
-       392,
-       "u"
-      ],
-      [
-       1797286921340,
-       149,
-       "u"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "platform",
-   "name": "NEX-Konto",
-   "components": [
-    {
-     "id": "account",
-     "name": "Konto",
-     "description": "Gemeinsames Konto für alle NEX-Produkte",
-     "status": "up",
-     "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -5712,7 +4909,840 @@
        "n": 18,
        "down": 0,
        "degraded": 0,
-       "avgMs": 626
+       "avgMs": 197
+      }
+     ],
+     "recent": [
+      [
+       1797282685607,
+       276,
+       "u"
+      ],
+      [
+       1797282985600,
+       190,
+       "u"
+      ],
+      [
+       1797283004185,
+       164,
+       "u"
+      ],
+      [
+       1797283303623,
+       141,
+       "u"
+      ],
+      [
+       1797283322149,
+       139,
+       "u"
+      ],
+      [
+       1797283621398,
+       160,
+       "u"
+      ],
+      [
+       1797283921383,
+       341,
+       "u"
+      ],
+      [
+       1797284221503,
+       414,
+       "u"
+      ],
+      [
+       1797284522248,
+       146,
+       "u"
+      ],
+      [
+       1797284822141,
+       166,
+       "u"
+      ],
+      [
+       1797285121663,
+       137,
+       "u"
+      ],
+      [
+       1797285421922,
+       150,
+       "u"
+      ],
+      [
+       1797285721787,
+       147,
+       "u"
+      ],
+      [
+       1797286022041,
+       147,
+       "u"
+      ],
+      [
+       1797286322175,
+       139,
+       "u"
+      ],
+      [
+       1797286622212,
+       392,
+       "u"
+      ],
+      [
+       1797286921340,
+       149,
+       "u"
+      ],
+      [
+       1797287222234,
+       154,
+       "u"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "platform",
+   "name": "NEX-Konto",
+   "components": [
+    {
+     "id": "account",
+     "name": "Konto",
+     "description": "Gemeinsames Konto für alle NEX-Produkte",
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
+     "uptime": {
+      "day": 1,
+      "d30": 1,
+      "d90": 1
+     },
+     "days": [
+      {
+       "date": "2026-09-16",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-17",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-18",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-19",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-20",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-21",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-22",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-23",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-24",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-25",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-26",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-27",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-28",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-29",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-09-30",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-01",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-02",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-03",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-04",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-05",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-06",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-07",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-08",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-09",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-10",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-11",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-12",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-13",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-14",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-15",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-16",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-17",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-18",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-19",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-20",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-21",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-22",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-23",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-24",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-25",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-26",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-27",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-28",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-29",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-30",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-10-31",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-01",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-02",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-03",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-04",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-05",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-06",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-07",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-08",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-09",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-10",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-11",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-12",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-13",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-14",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-15",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-16",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-17",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-18",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-19",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-20",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-21",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-22",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-23",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-24",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-25",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-26",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-27",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-28",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-29",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-11-30",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-01",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-02",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-03",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-04",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-05",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-06",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-07",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-08",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-09",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-10",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-11",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-12",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-13",
+       "level": "none",
+       "n": 0,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": null
+      },
+      {
+       "date": "2026-12-14",
+       "level": "up",
+       "n": 19,
+       "down": 0,
+       "degraded": 0,
+       "avgMs": 628
       }
      ],
      "recent": [
@@ -5805,6 +5835,11 @@
        1797286921340,
        783,
        "u"
+      ],
+      [
+       1797287222234,
+       648,
+       "u"
       ]
      ]
     },
@@ -5814,7 +5849,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-14T22:22:01.340Z",
+     "lastCheck": "2026-12-14T22:27:02.234Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -6536,10 +6571,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 18,
+       "n": 19,
        "down": 0,
        "degraded": 0,
-       "avgMs": 177
+       "avgMs": 176
       }
      ],
      "recent": [
@@ -6631,6 +6666,11 @@
       [
        1797286921340,
        165,
+       "u"
+      ],
+      [
+       1797287222234,
+       155,
        "u"
       ]
      ]
