@@ -55,6 +55,15 @@ export function classify(component, attempt) {
   if (component.expectBody && !(attempt.body || "").includes(component.expectBody)) {
     return { status: STATUS.DOWN, error: "unerwartete Antwort" };
   }
+  if (component.expectLocationHost) {
+    let host = "";
+    try {
+      host = new URL(attempt.location || "", component.url).host;
+    } catch {
+      /* unreadable Location counts as wrong */
+    }
+    if (host !== component.expectLocationHost) return { status: STATUS.DOWN, error: `Weiterleitung nach „${host || "–"}“` };
+  }
   if (attempt.ms > (component.degradedMs ?? 3000)) {
     return { status: STATUS.DEGRADED, error: `langsam (${attempt.ms} ms)` };
   }

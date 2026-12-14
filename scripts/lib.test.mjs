@@ -76,3 +76,10 @@ test("environment decides URLs and which components run", () => {
   config.environment = "dev";
   assert.deepEqual(enabledComponents(config).map((c) => c.url), ["https://dev.nex-tickets.de/api/health", "https://dev.nex-verein.de/"]);
 });
+
+test("redirect checks compare the Location host", () => {
+  const c = { url: "https://dev.nex-verein.de/auth/login", expectStatus: 303, expectLocationHost: "account.dev.nex-products.de" };
+  assert.equal(classify(c, { ok: true, http: 303, ms: 5, location: "https://account.dev.nex-products.de/oauth2/auth?x=1" }).status, "up");
+  assert.equal(classify(c, { ok: true, http: 303, ms: 5, location: "/error" }).status, "down");
+  assert.equal(classify(c, { ok: true, http: 200, ms: 5 }).status, "down");
+});

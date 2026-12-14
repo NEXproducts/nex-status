@@ -54,7 +54,8 @@ Was die Prüfungen bedeuten:
 | Ticketshop & Veranstalterbereich | tickets `/api/health` | Next-Prozess lebt (ohne DB) |
 | API & Datenbank | tickets `/api/public/statistics` | Backend antwortet **und** liest aus der DB (prod v1.91: noch Next-Route, danach Rust; die Prüfung passt für beide) |
 | Mobile App & Scanner | tickets `/api/public/mobile-config` | Endpunkt, den die App beim Start holt; mit `X-Nex-App-Version: 99.0.0`, sonst antwortet die neue Version mit 426 |
-| NEXverein | verein `/api/health` | Next auf dem Verein-Host |
+| Vereinsverwaltung | verein `/api/health` | Next auf dem Verein-Host (ohne DB) |
+| Anmeldung NEXverein | verein `/auth/login` | 303 zum Konto-Host: Verein-App und OIDC-Client stimmen |
 | Konto | account `/api/health` | Konto-App lebt |
 | Anmeldung | account `/.well-known/openid-configuration` | OIDC-Anbieter (Hydra) antwortet |
 
@@ -86,3 +87,4 @@ node --test scripts/lib.test.mjs
 7. **60-Tage-Regel:** GitHub schaltet Cron-Workflows in öffentlichen Repos nach 60 Tagen ohne Aktivität ab. Die Daten-Commits zählen als Aktivität. Falls `check` trotzdem stoppt, unter Actions wieder einschalten.
 8. **Messpunkt:** GitHub-Runner stehen meist in den USA. Die Antwortzeiten enthalten also den Weg über den Atlantik und sind höher als bei Nutzern in Deutschland. Sie eignen sich für Trends, nicht als absolute Werte.
 9. **Startseite:** `/` wird von Next aus dem ISR-Cache geliefert (`s-maxage=3600`). Sie bleibt grün, solange Next läuft, auch wenn die DB fehlt; dafür gibt es „API & Datenbank“.
+10. **NEXverein hat keinen öffentlichen Gesundheits-Endpunkt.** Alle `/api/verein/*` brauchen eine Anmeldung, auch `/api/verein/health` (Stand des täglichen Laufs). Backend, DB und Tageslauf von NEXverein werden deshalb noch nicht geprüft. Vorschlag: ein öffentlicher, anonymer Rust-Endpunkt (z. B. `GET /api/public/health`), der je Produkt nur `ok`/`degraded`/`down` meldet (DB, Job-Queue, Tageslauf NEXverein), ohne Zahlen oder Namen.

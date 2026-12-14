@@ -44,16 +44,16 @@ async function writeJson(file, value) {
 
 const exists = (f) => access(f).then(() => true, () => false);
 
-async function attempt(url, extraHeaders = {}) {
+async function attempt(url, extraHeaders = {}, redirect = "follow") {
   const started = performance.now();
   try {
     const res = await fetch(url, {
-      redirect: "follow",
+      redirect,
       signal: AbortSignal.timeout(TIMEOUT_MS),
       headers: { "user-agent": USER_AGENT, "cache-control": "no-cache", ...extraHeaders },
     });
     const body = await res.text();
-    return { ok: true, http: res.status, ms: Math.round(performance.now() - started), body: body.slice(0, 4096) };
+    return { ok: true, http: res.status, ms: Math.round(performance.now() - started), body: body.slice(0, 4096), location: res.headers.get("location") || "" };
   } catch (err) {
     const msg = err?.name === "TimeoutError" ? `Timeout nach ${TIMEOUT_MS / 1000} s` : (err?.cause?.code || err?.message || "Fehler");
     return { ok: false, ms: Math.round(performance.now() - started), error: String(msg) };
@@ -62,11 +62,11 @@ async function attempt(url, extraHeaders = {}) {
 
 /** Probe with one retry after 5 s, so a single dropped connection is not counted. */
 async function probe(component) {
-  let a = await attempt(component.url, component.headers);
+  let a = await attempt(component.url, component.headers, component.redirect);
   let c = classify(component, a);
   if (c.status === STATUS.DOWN) {
     await new Promise((r) => setTimeout(r, 5000));
-    a = await attempt(component.url, component.headers);
+    a = await attempt(component.url, component.headers, component.redirect);
     c = classify(component, a);
   }
   return { component: component.id, status: c.status, http: a.http ?? "", ms: a.ms, error: c.error };
@@ -217,7 +217,9 @@ async function recentSeries(today, ids, sinceMs) {
 const now = new Date();
 const nowIso = now.toISOString();
 const today = localDay(now, TZ);
-const components = enabledComponents(config);
+const components = enabledComponents(config).map((c) =>
+  c.expectLocationHost ? { ...c, expectLocationHost: ENV.hosts[c.expectLocationHost] } : c,
+);
 const statePath = path.join(ENV_DATA, "state.json");
 const state = await readJson(statePath, {});
 

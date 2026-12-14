@@ -80,12 +80,23 @@
       "components": [
         {
           "id": "verein",
-          "name": "NEXverein",
-          "description": "Vereinsverwaltung",
+          "name": "Vereinsverwaltung",
+          "description": "Web-App auf dem Verein-Host",
           "host": "verein",
           "path": "/api/health",
           "expectStatus": 200,
           "expectBody": "\"status\":\"ok\"",
+          "degradedMs": 5000
+        },
+        {
+          "id": "verein-login",
+          "name": "Anmeldung NEXverein",
+          "description": "Weiterleitung vom Verein zum NEX-Konto",
+          "host": "verein",
+          "path": "/auth/login",
+          "redirect": "manual",
+          "expectStatus": 303,
+          "expectLocationHost": "account",
           "degradedMs": 5000
         }
       ]
