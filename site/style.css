@@ -139,3 +139,4 @@ table.data th, table.data td { text-align: left; padding: 6px 20px; border-top: 
 table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .table-wrap { overflow-x: auto; }
 details summary { cursor: pointer; padding: 12px 20px; color: var(--text-2); font-size: 13px; border-top: 1px solid var(--border); }
+.notice { margin: 0 0 16px; padding: 12px 16px; border-radius: 10px; border: 1px dashed var(--maint); color: var(--text); background: var(--surface); font-size: 14px; }

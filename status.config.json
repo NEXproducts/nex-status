@@ -4,6 +4,27 @@
   "timezone": "Europe/Berlin",
   "historyDays": 90,
   "downAfterFailures": 2,
+  "environment": "dev",
+  "environments": {
+    "dev": {
+      "label": "Staging",
+      "notice": "Testbetrieb: Diese Seite prüft zurzeit die Staging-Umgebung mit dem neuesten Stand, nicht den Live-Betrieb.",
+      "hosts": {
+        "tickets": "dev.nex-tickets.de",
+        "verein": "dev.nex-verein.de",
+        "account": "account.dev.nex-products.de"
+      }
+    },
+    "prod": {
+      "label": "Live",
+      "notice": "",
+      "hosts": {
+        "tickets": "nex-tickets.de",
+        "verein": null,
+        "account": null
+      }
+    }
+  },
   "groups": [
     {
       "id": "nextickets",
@@ -12,8 +33,9 @@
         {
           "id": "website",
           "name": "Website",
-          "description": "Startseite und Veranstaltungsseiten auf nex-tickets.de",
-          "url": "https://nex-tickets.de/",
+          "description": "Startseite und Veranstaltungsseiten",
+          "host": "tickets",
+          "path": "/",
           "expectStatus": 200,
           "degradedMs": 5000
         },
@@ -21,7 +43,8 @@
           "id": "web-app",
           "name": "Ticketshop & Veranstalterbereich",
           "description": "Web-App für Ticketkauf und Verwaltung",
-          "url": "https://nex-tickets.de/api/health",
+          "host": "tickets",
+          "path": "/api/health",
           "expectStatus": 200,
           "expectBody": "\"status\":\"ok\"",
           "degradedMs": 5000
@@ -30,7 +53,8 @@
           "id": "api",
           "name": "API & Datenbank",
           "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
-          "url": "https://nex-tickets.de/api/public/statistics",
+          "host": "tickets",
+          "path": "/api/public/statistics",
           "expectStatus": 200,
           "expectBody": "\"success\":true",
           "degradedMs": 5000
@@ -39,7 +63,11 @@
           "id": "mobile",
           "name": "Mobile App & Scanner",
           "description": "Konfiguration und Anmeldung für die App",
-          "url": "https://nex-tickets.de/api/public/mobile-config",
+          "host": "tickets",
+          "path": "/api/public/mobile-config",
+          "headers": {
+            "x-nex-app-version": "99.0.0"
+          },
           "expectStatus": 200,
           "expectBody": "\"clientId\"",
           "degradedMs": 5000
@@ -53,34 +81,37 @@
         {
           "id": "verein",
           "name": "NEXverein",
-          "description": "Vereinsverwaltung auf nex-verein.de",
-          "url": "https://nex-verein.de/api/health",
+          "description": "Vereinsverwaltung",
+          "host": "verein",
+          "path": "/api/health",
           "expectStatus": 200,
-          "degradedMs": 5000,
-          "enabled": false
+          "expectBody": "\"status\":\"ok\"",
+          "degradedMs": 5000
         }
       ]
     },
     {
       "id": "platform",
-      "name": "Plattform",
+      "name": "NEX-Konto",
       "components": [
         {
           "id": "account",
-          "name": "NEX-Konto & Anmeldung",
+          "name": "Konto",
           "description": "Gemeinsames Konto für alle NEX-Produkte",
-          "url": "https://account.nex-products.de/",
+          "host": "account",
+          "path": "/api/health",
           "expectStatus": 200,
-          "degradedMs": 5000,
-          "enabled": false
+          "expectBody": "\"status\":\"ok\"",
+          "degradedMs": 5000
         },
         {
-          "id": "demo",
-          "name": "Demo-Umgebung",
-          "description": "demo.nex-tickets.de zum Ausprobieren",
-          "url": "https://demo.nex-tickets.de/api/public/statistics",
+          "id": "login",
+          "name": "Anmeldung",
+          "description": "Login für Web, App und Scanner",
+          "host": "account",
+          "path": "/.well-known/openid-configuration",
           "expectStatus": 200,
-          "expectBody": "\"success\":true",
+          "expectBody": "\"authorization_endpoint\"",
           "degradedMs": 5000
         }
       ]

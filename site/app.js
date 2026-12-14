@@ -191,6 +191,10 @@ async function mainPage() {
     console.error(err);
     return;
   }
+  incidents = incidents.filter((i) => !i.env || i.env === status.environment);
+  const notice = $("#notice");
+  notice.textContent = status.notice || "";
+  notice.hidden = !status.notice;
   const comps = status.groups.flatMap((g) => g.components);
   const openInc = incidents.filter((i) => i.state === "open");
   const ov = status.overall;
@@ -247,7 +251,8 @@ async function mainPage() {
 async function historyPage() {
   let incidents;
   try {
-    ({ incidents } = await load("incidents.json"));
+    const [{ incidents: all }, status] = await Promise.all([load("incidents.json"), load("status.json")]);
+    incidents = all.filter((i) => !i.env || i.env === status.environment);
   } catch {
     incidents = [];
   }

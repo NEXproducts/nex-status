@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  addDays, addToDay, classify, csvRow, dayLevel, localDay, nextState, overall, parseCsv, uptime, CSV_HEADER,
+  componentUrl, enabledComponents, addDays, addToDay, classify, csvRow, dayLevel, localDay, nextState, overall, parseCsv, uptime, CSV_HEADER,
 } from "./lib.mjs";
 
 const comp = { id: "api", expectStatus: 200, expectBody: '"ok"', degradedMs: 1000 };
@@ -63,4 +63,16 @@ test("overall picks the worst", () => {
   assert.equal(overall(["up", "degraded", "up"]), "degraded");
   assert.equal(overall(["up", "down", "degraded"]), "down");
   assert.equal(overall(["up", "unknown"]), "up");
+});
+
+test("environment decides URLs and which components run", () => {
+  const config = {
+    environment: "prod",
+    environments: { prod: { hosts: { tickets: "nex-tickets.de", verein: null } }, dev: { hosts: { tickets: "dev.nex-tickets.de", verein: "dev.nex-verein.de" } } },
+    groups: [{ id: "g", components: [{ id: "a", host: "tickets", path: "/api/health" }, { id: "v", host: "verein", path: "/" }] }],
+  };
+  assert.equal(componentUrl(config, config.groups[0].components[0]), "https://nex-tickets.de/api/health");
+  assert.deepEqual(enabledComponents(config).map((c) => c.id), ["a"]);
+  config.environment = "dev";
+  assert.deepEqual(enabledComponents(config).map((c) => c.url), ["https://dev.nex-tickets.de/api/health", "https://dev.nex-verein.de/"]);
 });

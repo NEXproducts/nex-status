@@ -19,10 +19,26 @@ export function addDays(day, n) {
   return d.toISOString().slice(0, 10);
 }
 
-/** All enabled components, flattened, each tagged with its group. */
+/** The environment the page currently watches (config.environment). */
+export function currentEnv(config) {
+  const env = config.environments?.[config.environment];
+  if (!env) throw new Error(`unknown environment "${config.environment}"`);
+  return { id: config.environment, ...env };
+}
+
+/** Full URL of a component in the current environment, or null if its host does not exist there. */
+export function componentUrl(config, c) {
+  if (c.url) return c.url;
+  const host = currentEnv(config).hosts?.[c.host];
+  return host ? `https://${host}${c.path ?? "/"}` : null;
+}
+
+/** Components that are checked: enabled and with a host in the current environment. */
 export function enabledComponents(config) {
   return config.groups.flatMap((g) =>
-    g.components.filter((c) => c.enabled !== false).map((c) => ({ ...c, group: g.id })),
+    g.components
+      .filter((c) => c.enabled !== false && componentUrl(config, c))
+      .map((c) => ({ ...c, url: componentUrl(config, c), group: g.id })),
   );
 }
 

@@ -11,13 +11,17 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   STATUS, CSV_HEADER, addDays, addToDay, classify, csvRow, dayLevel,
-  enabledComponents, localDay, nextState, overall, parseCsv, uptime,
+  currentEnv, enabledComponents, localDay, nextState, overall, parseCsv, uptime,
 } from "./lib.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
 const config = JSON.parse(await readFile(path.join(ROOT, "status.config.json"), "utf8"));
 const TZ = config.timezone;
+const ENV = currentEnv(config);
+// Measurements and state live per environment (data/<env>/…), so switching
+// from dev to prod starts a clean history and keeps the old one.
+const ENV_DATA = path.join(DATA, ENV.id);
 const TIMEOUT_MS = 15000;
 const USER_AGENT = `nex-status/1.0 (+https://github.com/${config.repo})`;
 const noProbe = process.argv.includes("--no-probe");
@@ -40,13 +44,13 @@ async function writeJson(file, value) {
 
 const exists = (f) => access(f).then(() => true, () => false);
 
-async function attempt(url) {
+async function attempt(url, extraHeaders = {}) {
   const started = performance.now();
   try {
     const res = await fetch(url, {
       redirect: "follow",
       signal: AbortSignal.timeout(TIMEOUT_MS),
-      headers: { "user-agent": USER_AGENT, "cache-control": "no-cache" },
+      headers: { "user-agent": USER_AGENT, "cache-control": "no-cache", ...extraHeaders },
     });
     const body = await res.text();
     return { ok: true, http: res.status, ms: Math.round(performance.now() - started), body: body.slice(0, 4096) };
@@ -58,11 +62,11 @@ async function attempt(url) {
 
 /** Probe with one retry after 5 s, so a single dropped connection is not counted. */
 async function probe(component) {
-  let a = await attempt(component.url);
+  let a = await attempt(component.url, component.headers);
   let c = classify(component, a);
   if (c.status === STATUS.DOWN) {
     await new Promise((r) => setTimeout(r, 5000));
-    a = await attempt(component.url);
+    a = await attempt(component.url, component.headers);
     c = classify(component, a);
   }
   return { component: component.id, status: c.status, http: a.http ?? "", ms: a.ms, error: c.error };
@@ -107,9 +111,9 @@ async function openIncident(component, st) {
     "Updates für die Statusseite bitte als Kommentar schreiben.",
   ].join("\n");
   const issue = await gh("POST", `/repos/${repo}/issues`, {
-    title: `Störung: ${component.name}`,
+    title: `Störung: ${component.name}${ENV.id === "prod" ? "" : ` (${ENV.label})`}`,
     body,
-    labels: ["incident", "auto", `component:${component.id}`, "major"],
+    labels: ["incident", "auto", `component:${component.id}`, `env:${ENV.id}`, "major"],
   });
   return issue.number;
 }
@@ -148,6 +152,8 @@ async function syncIncidents() {
       severity: labels.includes("major") ? "major" : labels.includes("minor") ? "minor" : "minor",
       auto: labels.includes("auto"),
       components: labels.filter((l) => l.startsWith("component:")).map((l) => l.slice(10)),
+      // Without an env label a manual notice applies to whatever the page watches.
+      env: labels.find((l) => l.startsWith("env:"))?.slice(4) ?? null,
       state: issue.state,
       createdAt: issue.created_at,
       closedAt: issue.closed_at,
@@ -168,8 +174,8 @@ async function syncIncidents() {
 
 // ---------- data files ----------
 
-const checksFile = (day) => path.join(DATA, "checks", day.slice(0, 4), day.slice(5, 7), `${day}.csv`);
-const dailyFile = (day) => path.join(DATA, "daily", `${day.slice(0, 7)}.json`);
+const checksFile = (day) => path.join(ENV_DATA, "checks", day.slice(0, 4), day.slice(5, 7), `${day}.csv`);
+const dailyFile = (day) => path.join(ENV_DATA, "daily", `${day.slice(0, 7)}.json`);
 
 async function appendChecks(day, rows) {
   const file = checksFile(day);
@@ -212,7 +218,7 @@ const now = new Date();
 const nowIso = now.toISOString();
 const today = localDay(now, TZ);
 const components = enabledComponents(config);
-const statePath = path.join(DATA, "state.json");
+const statePath = path.join(ENV_DATA, "state.json");
 const state = await readJson(statePath, {});
 
 if (!noProbe) {
@@ -243,7 +249,8 @@ if (!noProbe) {
   await writeJson(statePath, state);
 }
 
-const incidents = token ? await syncIncidents() : (await readJson(path.join(DATA, "incidents.json"), { incidents: [] })).incidents;
+const allIncidents = token ? await syncIncidents() : (await readJson(path.join(DATA, "incidents.json"), { incidents: [] })).incidents;
+const incidents = allIncidents.filter((i) => !i.env || i.env === ENV.id);
 
 // status.json: everything the dashboard needs in one small file.
 const days = Array.from({ length: config.historyDays }, (_, i) => addDays(today, i - config.historyDays + 1));
@@ -285,7 +292,7 @@ const comp = (c) => {
 };
 
 const groups = config.groups
-  .map((g) => ({ id: g.id, name: g.name, components: g.components.filter((c) => c.enabled !== false).map(comp) }))
+  .map((g) => ({ id: g.id, name: g.name, components: g.components.filter((c) => components.some((x) => x.id === c.id)).map(comp) }))
   .filter((g) => g.components.length > 0);
 const all = groups.flatMap((g) => g.components);
 
@@ -293,8 +300,11 @@ await writeJson(path.join(DATA, "status.json"), {
   title: config.title,
   repo: config.repo,
   timezone: TZ,
+  environment: ENV.id,
+  environmentLabel: ENV.label,
+  notice: ENV.notice || "",
   generatedAt: nowIso,
   overall: overall(all.map((c) => c.status)),
   groups,
-  planned: config.groups.flatMap((g) => g.components.filter((c) => c.enabled === false).map((c) => c.name)),
+  planned: config.groups.flatMap((g) => g.components.filter((c) => !components.some((x) => x.id === c.id)).map((c) => c.name)),
 });

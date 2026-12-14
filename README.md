@@ -10,9 +10,9 @@
 GitHub Actions (cron */5)            dieses Repo                         GitHub Pages
 scripts/check.mjs ──probes──▶ nex-tickets.de …
         │
-        ├─ data/checks/YYYY/MM/YYYY-MM-DD.csv   jede einzelne Messung (roh)
-        ├─ data/daily/YYYY-MM.json              Tageswerte je System
-        ├─ data/state.json                      aktueller Zustand, offene Issues
+        ├─ data/<env>/checks/YYYY/MM/…csv       jede einzelne Messung (roh)
+        ├─ data/<env>/daily/YYYY-MM.json        Tageswerte je System
+        ├─ data/<env>/state.json                aktueller Zustand, offene Issues
         ├─ data/incidents.json                  Meldungen aus Issues
         └─ data/status.json  ◀──── fetch (raw.githubusercontent.com) ──── site/
 ```
@@ -25,24 +25,38 @@ Alles läuft auf kostenlosen GitHub-Runnern; dafür muss das Repo öffentlich se
 
 ## Rohdaten
 
-`data/checks/…csv`: `time,component,status,http,ms,error`, Zeit in UTC, Dateien nach Kalendertag Europe/Berlin.
+`data/<env>/checks/…csv`: `time,component,status,http,ms,error`, Zeit in UTC, Dateien nach Kalendertag Europe/Berlin.
 `status` ist hier der gemessene Wert (`up`, `degraded` = langsamer als `degradedMs`, `down`).
 
-`data/daily/…json`: je Tag und System `n`, `up`, `degraded`, `down`, `msSum`, `msN`, `msMax`. Diese Werte zählen den **geglätteten** Status, den auch die Seite zeigt: ein einzelner fehlgeschlagener Lauf gilt als „eingeschränkt“, erst `downAfterFailures` (2) Fehlschläge hintereinander gelten als Störung. So erzeugen Aussetzer bei GitHub-Runnern keine falschen Ausfälle.
+`data/<env>/daily/…json`: je Tag und System `n`, `up`, `degraded`, `down`, `msSum`, `msN`, `msMax`. Diese Werte zählen den **geglätteten** Status, den auch die Seite zeigt: ein einzelner fehlgeschlagener Lauf gilt als „eingeschränkt“, erst `downAfterFailures` (2) Fehlschläge hintereinander gelten als Störung. So erzeugen Aussetzer bei GitHub-Runnern keine falschen Ausfälle.
+
+## Umgebung (dev → prod)
+
+`status.config.json` → `"environment"` legt fest, welche Umgebung die Seite prüft. Zurzeit `dev` (Staging, neuester Stand), denn prod läuft noch auf v1.91.0 und hat weder NEXverein noch das NEX-Konto. Solange nicht `prod` eingestellt ist, zeigt die Seite einen Hinweis „Testbetrieb“.
+
+Umstellen, sobald prod ausgerollt ist:
+1. Unter `environments.prod.hosts` `verein` und `account` eintragen (`nex-verein.de`, `account.nex-products.de`).
+2. `"environment": "prod"` setzen, committen.
+
+Messungen, Tageswerte und Zustand liegen je Umgebung unter `data/<env>/`. Der Wechsel beginnt also einen sauberen Verlauf, und der dev-Verlauf bleibt erhalten. Automatische Issues tragen `env:<env>`; Meldungen ohne `env:`-Label gelten für die gerade geprüfte Umgebung. `data/prod/` enthält schon die ersten Messungen gegen prod vom 14.12.
+
+Ein Host mit `null` gilt in dieser Umgebung als „nicht vorhanden“: Seine Systeme werden nicht geprüft und erscheinen unter „Bald hier“.
 
 ## Systeme ändern
 
-`status.config.json`: Gruppen und Systeme mit `url`, `expectStatus`, optional `expectBody` (Teilstring der Antwort) und `degradedMs`. `"enabled": false` zeigt ein System nur als „Bald hier“ an. Die `id` nie umbenennen, sonst reißt der Verlauf ab.
+`status.config.json`: Gruppen und Systeme mit `host` (Schlüssel aus `environments.*.hosts`) und `path`, optional `headers`, `expectStatus`, optional `expectBody` (Teilstring der Antwort) und `degradedMs`. `"enabled": false` schaltet ein System ab. Die `id` nie umbenennen, sonst reißt der Verlauf ab.
 
 Was die Prüfungen bedeuten:
 
-| System | URL | Was sie zeigt |
+| System | Pfad | Was sie zeigt |
 |---|---|---|
-| Website | `/` | Next liefert Seiten aus |
-| Ticketshop & Veranstalterbereich | `/api/health` | Next-Prozess lebt (ohne DB) |
-| API & Datenbank | `/api/public/statistics` | Backend antwortet **und** liest aus der DB (prod v1.91: noch Next-Route, ab dem nächsten Release Rust; die Prüfung passt für beide) |
-| Mobile App & Scanner | `/api/public/mobile-config` | Endpunkt, den die App beim Start holt |
-| Demo-Umgebung | demo…/`api/public/statistics` | wie API & Datenbank, auf demo |
+| Website | tickets `/` | Next liefert Seiten aus |
+| Ticketshop & Veranstalterbereich | tickets `/api/health` | Next-Prozess lebt (ohne DB) |
+| API & Datenbank | tickets `/api/public/statistics` | Backend antwortet **und** liest aus der DB (prod v1.91: noch Next-Route, danach Rust; die Prüfung passt für beide) |
+| Mobile App & Scanner | tickets `/api/public/mobile-config` | Endpunkt, den die App beim Start holt; mit `X-Nex-App-Version: 99.0.0`, sonst antwortet die neue Version mit 426 |
+| NEXverein | verein `/api/health` | Next auf dem Verein-Host |
+| Konto | account `/api/health` | Konto-App lebt |
+| Anmeldung | account `/.well-known/openid-configuration` | OIDC-Anbieter (Hydra) antwortet |
 
 ## Meldungen (Incidents)
 
@@ -65,7 +79,7 @@ node --test scripts/lib.test.mjs
 
 1. **Domain:** läuft unter `jochern.github.io/nex-status`. Für `status.nex-tickets.de`: CNAME bei Cloudflare auf `jochern.github.io` (nur DNS, ohne Proxy) und die Domain in den Pages-Einstellungen eintragen.
 2. **Sprache:** Deutsch wie die Produkte.
-3. **Umfang:** dev/staging, ntfy und Logs sind intern und nicht enthalten. Demo ist enthalten. NEXverein und Konto sind angelegt, aber aus, bis `nex-verein.de` und `account.nex-products.de` im DNS stehen; dann `enabled` entfernen.
+3. **Umfang:** ntfy, Logs und Demo sind nicht enthalten; die Seite prüft genau eine Umgebung (siehe oben).
 4. **Rust-Gesundheit:** `/api/health` geht öffentlich an Next. Prod läuft noch auf v1.91.0, dort sind auch Statistik und Mobile-Config Next-Routen. Als Stellvertreter für Backend und DB dient `/api/public/statistics`. Ein eigener öffentlicher Rust-Health-Pfad (z. B. `/api/public/health`) wäre sauberer.
 5. **Benachrichtigung:** Automatische Issues lösen die normale GitHub-Benachrichtigung aus. Ein Push auf ntfy wäre ein kleiner Zusatz.
 6. **Repo-Größe:** etwa 288 Commits und rund 70 KB CSV pro Tag. Das ist für Jahre unkritisch; bei Bedarf alte Monate zu `.csv.gz` packen.
