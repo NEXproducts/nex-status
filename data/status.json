@@ -2,7 +2,7 @@
  "title": "NEXtickets Status",
  "repo": "Jochern/nex-status",
  "timezone": "Europe/Berlin",
- "generatedAt": "2026-12-14T13:07:17.396Z",
+ "generatedAt": "2026-12-14T13:13:33.306Z",
  "overall": "up",
  "groups": [
   {
@@ -15,7 +15,7 @@
      "description": "Startseite und Veranstaltungsseiten auf nex-tickets.de",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-14T13:07:17.396Z",
+     "lastCheck": "2026-12-14T13:13:33.306Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -737,10 +737,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 3,
+       "n": 4,
        "down": 0,
        "degraded": 0,
-       "avgMs": 628
+       "avgMs": 669
       }
      ],
      "recent": [
@@ -758,6 +758,11 @@
        1797253637396,
        1298,
        "u"
+      ],
+      [
+       1797254013306,
+       791,
+       "u"
       ]
      ]
     },
@@ -767,7 +772,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-14T13:07:17.396Z",
+     "lastCheck": "2026-12-14T13:13:33.306Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -1489,10 +1494,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 3,
+       "n": 4,
        "down": 0,
        "degraded": 0,
-       "avgMs": 155
+       "avgMs": 152
       }
      ],
      "recent": [
@@ -1510,6 +1515,11 @@
        1797253637396,
        179,
        "u"
+      ],
+      [
+       1797254013306,
+       140,
+       "u"
       ]
      ]
     },
@@ -1519,7 +1529,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-14T13:07:17.396Z",
+     "lastCheck": "2026-12-14T13:13:33.306Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2241,10 +2251,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 3,
+       "n": 4,
        "down": 0,
        "degraded": 0,
-       "avgMs": 313
+       "avgMs": 279
       }
      ],
      "recent": [
@@ -2262,6 +2272,11 @@
        1797253637396,
        266,
        "u"
+      ],
+      [
+       1797254013306,
+       175,
+       "u"
       ]
      ]
     },
@@ -2271,7 +2286,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-14T13:07:17.396Z",
+     "lastCheck": "2026-12-14T13:13:33.306Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2993,10 +3008,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 3,
+       "n": 4,
        "down": 0,
        "degraded": 0,
-       "avgMs": 204
+       "avgMs": 187
       }
      ],
      "recent": [
@@ -3014,6 +3029,11 @@
        1797253637396,
        284,
        "u"
+      ],
+      [
+       1797254013306,
+       137,
+       "u"
       ]
      ]
     }
@@ -3029,7 +3049,7 @@
      "description": "demo.nex-tickets.de zum Ausprobieren",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-14T13:07:17.396Z",
+     "lastCheck": "2026-12-14T13:13:33.306Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -3751,10 +3771,10 @@
       {
        "date": "2026-12-14",
        "level": "up",
-       "n": 3,
+       "n": 4,
        "down": 0,
        "degraded": 0,
-       "avgMs": 533
+       "avgMs": 620
       }
      ],
      "recent": [
@@ -3771,6 +3791,11 @@
       [
        1797253637396,
        886,
+       "u"
+      ],
+      [
+       1797254013306,
+       881,
        "u"
       ]
      ]
