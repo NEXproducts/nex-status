@@ -7,7 +7,7 @@
 ## So funktioniert es
 
 ```
-GitHub Actions (cron */5)            dieses Repo                         GitHub Pages
+GitHub Actions (Kette, alle 5 min)            dieses Repo                         GitHub Pages
 scripts/check.mjs ──probes──▶ nex-tickets.de …
         │
         ├─ data/<env>/checks/YYYY/MM/…csv       jede einzelne Messung (roh)
@@ -17,7 +17,7 @@ scripts/check.mjs ──probes──▶ nex-tickets.de …
         └─ data/status.json  ◀──── fetch (raw.githubusercontent.com) ──── site/
 ```
 
-- **check** (`.github/workflows/check.yml`) prüft alle aktiven Systeme nacheinander, mit einer Wiederholung nach 5 s, und committet die Daten. GitHub startet geplante Läufe unter Last verspätet; die echten Abstände liegen oft zwischen 5 und 15 Minuten. Jede Zeile trägt ihren eigenen Zeitstempel.
+- **check** (`.github/workflows/check.yml`, `scripts/run-loop.sh`) prüft alle aktiven Systeme nacheinander, mit einer Wiederholung nach 5 s, und committet die Daten. Ein Lauf prüft alle 5 Minuten, gut 5,5 Stunden lang, und startet dann selbst den nächsten Lauf (`workflow_dispatch`). Grund: GitHubs Cron feuert seit Ende 2026 nur wenige Male am Tag, Stunden zu spät, auch in alten Repos (siehe GitHub-Community-Diskussionen #215049, #214219). Der Cron bleibt als Neustart, falls die Kette reißt. Kette anhalten: laufenden `check`-Lauf abbrechen; dann startet sie erst der nächste Cron-Lauf wieder.
 - **pages** veröffentlicht nur `site/`. Die Seite liest die Daten direkt aus dem Repo, deshalb braucht es keinen Deploy pro Messung.
 - **test** führt `node --test scripts/lib.test.mjs` aus.
 

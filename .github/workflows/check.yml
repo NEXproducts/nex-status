@@ -1,18 +1,21 @@
 name: check
 
 on:
+  # GitHub's cron fires only a few times a day since late 2026 (hours late,
+  # also in old repos), so it only restarts the chain if it ever breaks.
   schedule:
-    # GitHub's minimum. Under load GitHub starts scheduled runs late, so the
-    # real spacing is often 5-15 minutes; every run stores its own timestamp.
-    # Off the full five minutes, where GitHub queues the most schedules.
     - cron: "2-59/5 * * * *"
+  # Normal path: every run starts its successor before it ends.
   workflow_dispatch:
 
 permissions:
   contents: write
   issues: write
+  actions: write
 
-# One run at a time: every run appends to the same files and pushes.
+# One run at a time. A successor (or a cron run) waits as pending until the
+# current run ends; GitHub keeps only the newest pending run, so there is
+# never more than one chain.
 concurrency:
   group: check
   cancel-in-progress: false
@@ -20,28 +23,25 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    # GitHub ends hosted jobs after 6 h; the loop stops after 340 min.
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
 
-      - name: Probe components and update data
-        run: node scripts/check.mjs
+      - name: Check every 5 minutes for about 5.5 hours
+        run: scripts/run-loop.sh
         env:
+          # Repo variable only for testing the hand-over with a short run.
+          RUN_MINUTES: ${{ vars.RUN_MINUTES || 340 }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit data
-        run: |
-          git config user.name "nex-status[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -q -m "data: check $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do
-            git push -q && exit 0
-            git pull -q --rebase && continue
-            exit 1
-          done
-          exit 1
+      # A workflow_dispatch from GITHUB_TOKEN does start a new run (unlike
+      # pushes). Skipped when someone cancels the run, to stop the chain.
+      - name: Start the next run
+        if: ${{ !cancelled() }}
+        run: gh workflow run check.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
