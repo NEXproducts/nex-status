@@ -5,7 +5,7 @@
  "environment": "dev",
  "environmentLabel": "Staging",
  "notice": "Testbetrieb: Diese Seite prüft zurzeit die Staging-Umgebung mit dem neuesten Stand, nicht den Live-Betrieb.",
- "generatedAt": "2026-12-14T13:16:24.282Z",
+ "generatedAt": "2026-12-14T13:16:47.757Z",
  "overall": "up",
  "groups": [
   {
@@ -16,13 +16,13 @@
      "id": "website",
      "name": "Website",
      "description": "Startseite und Veranstaltungsseiten",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -739,26 +739,32 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 1513
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       1513,
+       "u"
+      ]
+     ]
     },
     {
      "id": "web-app",
      "name": "Ticketshop & Veranstalterbereich",
      "description": "Web-App für Ticketkauf und Verwaltung",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -1475,26 +1481,32 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 234
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       234,
+       "u"
+      ]
+     ]
     },
     {
      "id": "api",
      "name": "API & Datenbank",
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -2211,26 +2223,32 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 476
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       476,
+       "u"
+      ]
+     ]
     },
     {
      "id": "mobile",
      "name": "Mobile App & Scanner",
      "description": "Konfiguration und Anmeldung für die App",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -2947,14 +2965,20 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 222
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       222,
+       "u"
+      ]
+     ]
     }
    ]
   },
@@ -2966,13 +2990,13 @@
      "id": "verein",
      "name": "NEXverein",
      "description": "Vereinsverwaltung",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -3689,14 +3713,20 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 690
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       690,
+       "u"
+      ]
+     ]
     }
    ]
   },
@@ -3708,13 +3738,13 @@
      "id": "account",
      "name": "Konto",
      "description": "Gemeinsames Konto für alle NEX-Produkte",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -4431,26 +4461,32 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 629
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       629,
+       "u"
+      ]
+     ]
     },
     {
      "id": "login",
      "name": "Anmeldung",
      "description": "Login für Web, App und Scanner",
-     "status": "unknown",
-     "since": null,
-     "lastCheck": null,
+     "status": "up",
+     "since": "2026-12-14T13:16:47.757Z",
+     "lastCheck": "2026-12-14T13:16:47.757Z",
      "uptime": {
-      "day": null,
-      "d30": null,
-      "d90": null
+      "day": 1,
+      "d30": 1,
+      "d90": 1
      },
      "days": [
       {
@@ -5167,14 +5203,20 @@
       },
       {
        "date": "2026-12-14",
-       "level": "none",
-       "n": 0,
+       "level": "up",
+       "n": 1,
        "down": 0,
        "degraded": 0,
-       "avgMs": null
+       "avgMs": 199
       }
      ],
-     "recent": []
+     "recent": [
+      [
+       1797254207757,
+       199,
+       "u"
+      ]
+     ]
     }
    ]
   }
