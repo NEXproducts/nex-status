@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXtickets Status</title>
+  <meta name="description" content="Aktueller Status und Verfügbarkeit von NEXtickets und NEXverein.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%230aac23'/></svg>">
+</head>
+<body data-page="main">
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./">NEXtickets <span>Status</span></a>
+      <nav class="top"><a href="./" aria-current="page">Übersicht</a><a href="history.html">Verlauf</a><a href="https://github.com/Jochern/nex-status/tree/main/data">Rohdaten</a></nav>
+    </header>
+    <div id="banner" class="banner loading" role="status">Status wird geladen …</div>
+    <section id="active" class="card" hidden></section>
+    <section id="components" class="card"></section>
+    <section class="card">
+      <div class="chart-head"><h2>Antwortzeit, letzte 24 Stunden</h2>
+        <label><span class="sr-only">System</span><select id="chart-select"></select></label></div>
+      <div id="chart" class="chart"></div>
+    </section>
+    <section id="past" class="card"></section>
+    <footer>
+      <p><a href="history.html">Alle früheren Meldungen</a></p>
+      <p>Geprüft etwa alle 5 Minuten von außen über GitHub Actions. Alle Messungen liegen offen im <a href="https://github.com/Jochern/nex-status">Repository</a>.</p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

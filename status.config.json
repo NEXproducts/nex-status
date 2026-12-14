@@ -1,0 +1,89 @@
+{
+  "title": "NEXtickets Status",
+  "repo": "Jochern/nex-status",
+  "timezone": "Europe/Berlin",
+  "historyDays": 90,
+  "downAfterFailures": 2,
+  "groups": [
+    {
+      "id": "nextickets",
+      "name": "NEXtickets",
+      "components": [
+        {
+          "id": "website",
+          "name": "Website",
+          "description": "Startseite und Veranstaltungsseiten auf nex-tickets.de",
+          "url": "https://nex-tickets.de/",
+          "expectStatus": 200,
+          "degradedMs": 5000
+        },
+        {
+          "id": "web-app",
+          "name": "Ticketshop & Veranstalterbereich",
+          "description": "Web-App für Ticketkauf und Verwaltung",
+          "url": "https://nex-tickets.de/api/health",
+          "expectStatus": 200,
+          "expectBody": "\"status\":\"ok\"",
+          "degradedMs": 5000
+        },
+        {
+          "id": "api",
+          "name": "API & Datenbank",
+          "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
+          "url": "https://nex-tickets.de/api/public/statistics",
+          "expectStatus": 200,
+          "expectBody": "\"success\":true",
+          "degradedMs": 5000
+        },
+        {
+          "id": "mobile",
+          "name": "Mobile App & Scanner",
+          "description": "Konfiguration und Anmeldung für die App",
+          "url": "https://nex-tickets.de/api/public/mobile-config",
+          "expectStatus": 200,
+          "expectBody": "\"clientId\"",
+          "degradedMs": 5000
+        }
+      ]
+    },
+    {
+      "id": "nexverein",
+      "name": "NEXverein",
+      "components": [
+        {
+          "id": "verein",
+          "name": "NEXverein",
+          "description": "Vereinsverwaltung auf nex-verein.de",
+          "url": "https://nex-verein.de/api/health",
+          "expectStatus": 200,
+          "degradedMs": 5000,
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "name": "Plattform",
+      "components": [
+        {
+          "id": "account",
+          "name": "NEX-Konto & Anmeldung",
+          "description": "Gemeinsames Konto für alle NEX-Produkte",
+          "url": "https://account.nex-products.de/",
+          "expectStatus": 200,
+          "degradedMs": 5000,
+          "enabled": false
+        },
+        {
+          "id": "demo",
+          "name": "Demo-Umgebung",
+          "description": "demo.nex-tickets.de zum Ausprobieren",
+          "url": "https://demo.nex-tickets.de/api/public/statistics",
+          "expectStatus": 200,
+          "expectBody": "\"success\":true",
+          "degradedMs": 5000
+        }
+      ]
+    }
+  ]
+}
