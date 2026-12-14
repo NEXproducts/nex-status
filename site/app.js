@@ -197,9 +197,15 @@ async function mainPage() {
   notice.hidden = !status.notice;
   const comps = status.groups.flatMap((g) => g.components);
   const openInc = incidents.filter((i) => i.state === "open");
-  const ov = status.overall;
+  // Old data must not look like "all good": after 30 minutes without a run the
+  // banner says the status is unknown instead of repeating the last result.
+  const ageMin = (Date.now() - Date.parse(status.generatedAt)) / 60000;
+  const stale = ageMin > 30;
+  const ov = stale ? "degraded" : status.overall;
   $("#banner").className = `banner ${ov}`;
-  $("#banner").innerHTML = `${ICONS[ov]}<div>${BANNER[ov]}<small>Zuletzt geprüft ${fmtFull(status.generatedAt)}</small></div>`;
+  $("#banner").innerHTML = stale
+    ? `${ICONS.degraded}<div>Status zurzeit unbekannt<small>Die letzte Prüfung liegt ${Math.round(ageMin)} Minuten zurück (${fmtFull(status.generatedAt)}). Die angezeigten Werte sind nicht aktuell.</small></div>`
+    : `${ICONS[ov]}<div>${BANNER[ov]}<small>Zuletzt geprüft ${fmtFull(status.generatedAt)}</small></div>`;
 
   $("#active").innerHTML = openInc.length ? `<h2>Aktuelle Meldungen</h2>${openInc.map((i) => incidentHtml(i)).join("")}` : "";
   $("#active").hidden = !openInc.length;
