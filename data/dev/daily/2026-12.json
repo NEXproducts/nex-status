@@ -75,76 +75,76 @@
  },
  "2026-12-15": {
   "website": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 9451,
-   "msN": 8,
+   "msSum": 10666,
+   "msN": 9,
    "msMax": 1889
   },
   "web-app": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 2430,
-   "msN": 8,
+   "msSum": 2631,
+   "msN": 9,
    "msMax": 497
   },
   "api": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 2911,
-   "msN": 8,
+   "msSum": 3252,
+   "msN": 9,
    "msMax": 716
   },
   "mobile": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 1855,
-   "msN": 8,
+   "msSum": 2183,
+   "msN": 9,
    "msMax": 433
   },
   "verein": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 5273,
-   "msN": 8,
+   "msSum": 5851,
+   "msN": 9,
    "msMax": 827
   },
   "verein-login": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 1774,
-   "msN": 8,
+   "msSum": 1927,
+   "msN": 9,
    "msMax": 377
   },
   "account": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 4773,
-   "msN": 8,
+   "msSum": 5378,
+   "msN": 9,
    "msMax": 667
   },
   "login": {
-   "n": 8,
-   "up": 8,
+   "n": 9,
+   "up": 9,
    "degraded": 0,
    "down": 0,
-   "msSum": 1352,
-   "msN": 8,
-   "msMax": 190
+   "msSum": 1647,
+   "msN": 9,
+   "msMax": 295
   }
  }
 }
