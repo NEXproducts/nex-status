@@ -4,7 +4,8 @@ on:
   schedule:
     # GitHub's minimum. Under load GitHub starts scheduled runs late, so the
     # real spacing is often 5-15 minutes; every run stores its own timestamp.
-    - cron: "*/5 * * * *"
+    # Off the full five minutes, where GitHub queues the most schedules.
+    - cron: "2-59/5 * * * *"
   workflow_dispatch:
 
 permissions:
