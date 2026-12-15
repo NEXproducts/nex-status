@@ -5,7 +5,7 @@
  "environment": "dev",
  "environmentLabel": "Staging",
  "notice": "Testbetrieb: Diese Seite prüft zurzeit die Staging-Umgebung mit dem neuesten Stand, nicht den Live-Betrieb.",
- "generatedAt": "2026-12-15T13:48:54.642Z",
+ "generatedAt": "2026-12-15T13:53:54.734Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-15T07:23:40.710Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,10 +740,10 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 1,
-       "avgMs": 885
+       "avgMs": 884
       }
      ],
      "recent": [
@@ -1771,6 +1771,11 @@
        1797342534642,
        593,
        "u"
+      ],
+      [
+       1797342834734,
+       790,
+       "u"
       ]
      ]
     },
@@ -1780,7 +1785,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2502,7 +2507,7 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 202
@@ -3533,6 +3538,11 @@
        1797342534642,
        140,
        "u"
+      ],
+      [
+       1797342834734,
+       168,
+       "u"
       ]
      ]
     },
@@ -3542,7 +3552,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -4264,7 +4274,7 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 315
@@ -5295,6 +5305,11 @@
        1797342534642,
        216,
        "u"
+      ],
+      [
+       1797342834734,
+       241,
+       "u"
       ]
      ]
     },
@@ -5304,7 +5319,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -6026,7 +6041,7 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 162
@@ -7057,6 +7072,11 @@
        1797342534642,
        138,
        "u"
+      ],
+      [
+       1797342834734,
+       129,
+       "u"
       ]
      ]
     }
@@ -7072,7 +7092,7 @@
      "description": "Web-App auf dem Verein-Host",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -7794,10 +7814,10 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
-       "avgMs": 521
+       "avgMs": 520
       }
      ],
      "recent": [
@@ -8825,6 +8845,11 @@
        1797342534642,
        407,
        "u"
+      ],
+      [
+       1797342834734,
+       374,
+       "u"
       ]
      ]
     },
@@ -8834,7 +8859,7 @@
      "description": "Weiterleitung vom Verein zum NEX-Konto",
      "status": "up",
      "since": "2026-12-14T21:11:25.607Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -9556,7 +9581,7 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 157
@@ -10587,6 +10612,11 @@
        1797342534642,
        111,
        "u"
+      ],
+      [
+       1797342834734,
+       107,
+       "u"
       ]
      ]
     }
@@ -10602,7 +10632,7 @@
      "description": "Gemeinsames Konto für alle NEX-Produkte",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -11324,7 +11354,7 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 521
@@ -12355,6 +12385,11 @@
        1797342534642,
        351,
        "u"
+      ],
+      [
+       1797342834734,
+       415,
+       "u"
       ]
      ]
     },
@@ -12364,7 +12399,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-15T13:48:54.642Z",
+     "lastCheck": "2026-12-15T13:53:54.734Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -13086,10 +13121,10 @@
       {
        "date": "2026-12-15",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
-       "avgMs": 149
+       "avgMs": 148
       }
      ],
      "recent": [
@@ -14116,6 +14151,11 @@
       [
        1797342534642,
        110,
+       "u"
+      ],
+      [
+       1797342834734,
+       102,
        "u"
       ]
      ]
