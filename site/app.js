@@ -1,6 +1,6 @@
 // NEX status dashboard. Data comes straight from the repo, so the
 // page is always as fresh as the last check run, without redeploying Pages.
-const REPO = "Jochern/nex-status";
+const REPO = "NEXproducts/nex-status";
 const LOCAL = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
 const DATA = LOCAL ? "../data/" : `https://raw.githubusercontent.com/${REPO}/main/data/`;
 const TZ = "Europe/Berlin";

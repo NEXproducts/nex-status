@@ -2,7 +2,7 @@
 
 Öffentliche Statusseite für NEXtickets, NEXverein und das NEX-Konto, im Stil von githubstatus.com.
 
-**Dashboard:** https://jochern.github.io/nex-status/
+**Dashboard:** https://nexproducts.github.io/nex-status/
 
 ## So funktioniert es
 
@@ -78,7 +78,7 @@ node --test scripts/lib.test.mjs
 
 ## Offene Fragen (Annahmen beim Bau)
 
-1. **Domain:** läuft unter `jochern.github.io/nex-status`. Für `status.nex-tickets.de`: CNAME bei Cloudflare auf `jochern.github.io` (nur DNS, ohne Proxy) und die Domain in den Pages-Einstellungen eintragen.
+1. **Domain:** läuft unter `nexproducts.github.io/nex-status`. Für `status.nex-tickets.de`: CNAME bei Cloudflare auf `nexproducts.github.io` (nur DNS, ohne Proxy) und die Domain in den Pages-Einstellungen eintragen.
 2. **Sprache:** Deutsch wie die Produkte.
 3. **Umfang:** ntfy, Logs und Demo sind nicht enthalten; die Seite prüft genau eine Umgebung (siehe oben).
 4. **Rust-Gesundheit:** `/api/health` geht öffentlich an Next. Prod läuft noch auf v1.91.0, dort sind auch Statistik und Mobile-Config Next-Routen. Als Stellvertreter für Backend und DB dient `/api/public/statistics`. Ein eigener öffentlicher Rust-Health-Pfad (z. B. `/api/public/health`) wäre sauberer.
