@@ -1,18 +1,18 @@
 {
  "website": {
-  "status": "degraded",
-  "since": "2026-12-15T07:18:41.281Z",
+  "status": "up",
+  "since": "2026-12-15T07:23:40.710Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
-  "lastError": "langsam (5149 ms)"
+  "lastCheck": "2026-12-15T07:23:40.710Z",
+  "lastError": ""
  },
  "web-app": {
   "status": "up",
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  },
  "api": {
@@ -20,7 +20,7 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  },
  "mobile": {
@@ -28,7 +28,7 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  },
  "verein": {
@@ -36,7 +36,7 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  },
  "account": {
@@ -44,7 +44,7 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  },
  "login": {
@@ -52,7 +52,7 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  },
  "verein-login": {
@@ -60,7 +60,7 @@
   "since": "2026-12-14T21:11:25.607Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-15T07:18:41.281Z",
+  "lastCheck": "2026-12-15T07:23:40.710Z",
   "lastError": ""
  }
 }
