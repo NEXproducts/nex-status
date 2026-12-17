@@ -1,3 +1,73 @@
 {
- "incidents": []
+ "incidents": [
+  {
+   "number": 3,
+   "title": "Störung: Konto (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "account"
+   ],
+   "env": "dev",
+   "state": "closed",
+   "createdAt": "2026-12-17T22:48:37Z",
+   "closedAt": "2026-12-17T22:53:23Z",
+   "updatedAt": "2026-12-17T22:53:23Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/3",
+   "body": "**Konto** ist seit 17.12.2026, 23:48:16 nicht erreichbar.\n\nFehler: unerwartete Antwort\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": [
+    {
+     "at": "2026-12-17T22:53:23Z",
+     "body": "Behoben: **Konto** antwortet wieder normal (17.12.2026, 23:53:23)."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Störung: Vereinsverwaltung (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "verein"
+   ],
+   "env": "dev",
+   "state": "closed",
+   "createdAt": "2026-12-17T22:48:37Z",
+   "closedAt": "2026-12-17T22:53:22Z",
+   "updatedAt": "2026-12-17T22:53:22Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/2",
+   "body": "**Vereinsverwaltung** ist seit 17.12.2026, 23:48:16 nicht erreichbar.\n\nFehler: unerwartete Antwort\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": [
+    {
+     "at": "2026-12-17T22:53:21Z",
+     "body": "Behoben: **Vereinsverwaltung** antwortet wieder normal (17.12.2026, 23:53:21)."
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "title": "Störung: Ticketshop & Veranstalterbereich (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "web-app"
+   ],
+   "env": "dev",
+   "state": "closed",
+   "createdAt": "2026-12-17T22:48:36Z",
+   "closedAt": "2026-12-17T22:53:20Z",
+   "updatedAt": "2026-12-17T22:53:20Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/1",
+   "body": "**Ticketshop & Veranstalterbereich** ist seit 17.12.2026, 23:48:16 nicht erreichbar.\n\nFehler: unerwartete Antwort\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": [
+    {
+     "at": "2026-12-17T22:53:20Z",
+     "body": "Behoben: **Ticketshop & Veranstalterbereich** antwortet wieder normal (17.12.2026, 23:53:19)."
+    }
+   ]
+  }
+ ]
 }
