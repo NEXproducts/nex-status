@@ -5,7 +5,7 @@
  "environment": "dev",
  "environmentLabel": "Staging",
  "notice": "Testbetrieb: Diese Seite prüft zurzeit die Staging-Umgebung mit dem neuesten Stand, nicht den Live-Betrieb.",
- "generatedAt": "2026-12-17T20:28:16.104Z",
+ "generatedAt": "2026-12-17T20:33:15.576Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-17T05:21:57.584Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,18 +740,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 2,
-       "avgMs": 1446
+       "avgMs": 1444
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       1016,
-       "u"
-      ],
       [
        1797453363280,
        1013,
@@ -2211,6 +2206,11 @@
        1797539296104,
        1780,
        "u"
+      ],
+      [
+       1797539595576,
+       1006,
+       "u"
       ]
      ]
     },
@@ -2220,7 +2220,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-17T17:12:45.690Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2942,18 +2942,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 1,
        "avgMs": 345
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       324,
-       "u"
-      ],
       [
        1797453363280,
        201,
@@ -4413,6 +4408,11 @@
        1797539296104,
        307,
        "u"
+      ],
+      [
+       1797539595576,
+       218,
+       "u"
       ]
      ]
     },
@@ -4422,7 +4422,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-17T05:06:57.994Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -5144,18 +5144,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 1,
-       "avgMs": 594
+       "avgMs": 593
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       283,
-       "u"
-      ],
       [
        1797453363280,
        322,
@@ -6615,6 +6610,11 @@
        1797539296104,
        749,
        "u"
+      ],
+      [
+       1797539595576,
+       345,
+       "u"
       ]
      ]
     },
@@ -6624,7 +6624,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -7346,18 +7346,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 0,
        "avgMs": 268
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       161,
-       "u"
-      ],
       [
        1797453363280,
        160,
@@ -8817,6 +8812,11 @@
        1797539296104,
        157,
        "u"
+      ],
+      [
+       1797539595576,
+       181,
+       "u"
       ]
      ]
     }
@@ -8832,7 +8832,7 @@
      "description": "Web-App auf dem Verein-Host",
      "status": "up",
      "since": "2026-12-17T17:12:45.690Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -9554,18 +9554,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 2,
-       "avgMs": 803
+       "avgMs": 802
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       581,
-       "u"
-      ],
       [
        1797453363280,
        563,
@@ -11025,6 +11020,11 @@
        1797539296104,
        779,
        "u"
+      ],
+      [
+       1797539595576,
+       429,
+       "u"
       ]
      ]
     },
@@ -11034,7 +11034,7 @@
      "description": "Weiterleitung vom Verein zum NEX-Konto",
      "status": "up",
      "since": "2026-12-14T21:11:25.607Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -11756,18 +11756,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 0,
        "avgMs": 812
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       165,
-       "u"
-      ],
       [
        1797453363280,
        182,
@@ -13227,6 +13222,11 @@
        1797539296104,
        533,
        "u"
+      ],
+      [
+       1797539595576,
+       629,
+       "u"
       ]
      ]
     }
@@ -13242,7 +13242,7 @@
      "description": "Gemeinsames Konto für alle NEX-Produkte",
      "status": "up",
      "since": "2026-12-17T16:22:46.412Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -13964,18 +13964,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 1,
-       "avgMs": 823
+       "avgMs": 822
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       757,
-       "u"
-      ],
       [
        1797453363280,
        586,
@@ -15435,6 +15430,11 @@
        1797539296104,
        1063,
        "u"
+      ],
+      [
+       1797539595576,
+       499,
+       "u"
       ]
      ]
     },
@@ -15444,7 +15444,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-14T13:16:47.757Z",
-     "lastCheck": "2026-12-17T20:28:16.104Z",
+     "lastCheck": "2026-12-17T20:33:15.576Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -16166,18 +16166,13 @@
       {
        "date": "2026-12-17",
        "level": "up",
-       "n": 262,
+       "n": 263,
        "down": 0,
        "degraded": 0,
-       "avgMs": 849
+       "avgMs": 848
       }
      ],
      "recent": [
-      [
-       1797453063443,
-       264,
-       "u"
-      ],
       [
        1797453363280,
        293,
@@ -17636,6 +17631,11 @@
       [
        1797539296104,
        1942,
+       "u"
+      ],
+      [
+       1797539595576,
+       439,
        "u"
       ]
      ]
