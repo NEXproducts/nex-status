@@ -511,3 +511,11 @@ time,component,status,http,ms,error
 2026-12-20T04:11:57.896Z,verein-login,up,303,406,
 2026-12-20T04:11:57.896Z,account,up,200,435,
 2026-12-20T04:11:57.896Z,login,up,200,496,
+2026-12-20T04:16:58.180Z,website,up,200,774,
+2026-12-20T04:16:58.180Z,web-app,down,404,314,"HTTP 404, erwartet 200"
+2026-12-20T04:16:58.180Z,api,down,404,234,"HTTP 404, erwartet 200"
+2026-12-20T04:16:58.180Z,mobile,down,404,181,"HTTP 404, erwartet 200"
+2026-12-20T04:16:58.180Z,verein,down,404,514,"HTTP 404, erwartet 200"
+2026-12-20T04:16:58.180Z,verein-login,up,303,135,
+2026-12-20T04:16:58.180Z,account,down,404,438,"HTTP 404, erwartet 200"
+2026-12-20T04:16:58.180Z,login,up,200,131,
