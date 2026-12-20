@@ -1,53 +1,53 @@
 {
  "website": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": ""
  },
  "web-app": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": "",
   "issueAuto": false
  },
  "api": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": ""
  },
  "mobile": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": ""
  },
  "verein": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "DEPTH_ZERO_SELF_SIGNED_CERT",
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": "",
   "issueAuto": false
  },
  "account": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "DEPTH_ZERO_SELF_SIGNED_CERT",
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": "",
   "issueAuto": false
  },
  "login": {
@@ -55,15 +55,15 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
+  "lastCheck": "2026-12-20T03:56:57.682Z",
   "lastError": ""
  },
  "verein-login": {
-  "status": "degraded",
-  "since": "2026-12-20T03:51:57.661Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T03:56:57.682Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T03:51:57.661Z",
-  "lastError": "DEPTH_ZERO_SELF_SIGNED_CERT"
+  "lastCheck": "2026-12-20T03:56:57.682Z",
+  "lastError": ""
  }
 }
