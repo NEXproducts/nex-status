@@ -799,3 +799,11 @@ time,component,status,http,ms,error
 2026-12-20T07:11:58.523Z,verein-login,down,404,441,"HTTP 404, erwartet 303"
 2026-12-20T07:11:58.523Z,account,down,404,430,"HTTP 404, erwartet 200"
 2026-12-20T07:11:58.523Z,login,down,404,513,"HTTP 404, erwartet 200"
+2026-12-20T07:16:58.609Z,website,up,200,823,
+2026-12-20T07:16:58.609Z,web-app,up,200,143,
+2026-12-20T07:16:58.609Z,api,up,200,186,
+2026-12-20T07:16:58.609Z,mobile,up,200,149,
+2026-12-20T07:16:58.609Z,verein,down,404,826,"HTTP 404, erwartet 200"
+2026-12-20T07:16:58.609Z,verein-login,down,404,514,"HTTP 404, erwartet 303"
+2026-12-20T07:16:58.609Z,account,down,404,504,"HTTP 404, erwartet 200"
+2026-12-20T07:16:58.609Z,login,down,404,427,"HTTP 404, erwartet 200"

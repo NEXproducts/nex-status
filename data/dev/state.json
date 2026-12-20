@@ -1,69 +1,71 @@
 {
  "website": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T07:16:58.609Z",
+  "lastError": ""
  },
  "web-app": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-20T07:16:58.609Z",
+  "lastError": "",
   "issueAuto": false
  },
  "api": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T07:16:58.609Z",
+  "lastError": ""
  },
  "mobile": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T07:16:58.609Z",
+  "lastError": ""
  },
  "verein": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
+  "status": "down",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 2,
+  "issue": 4,
+  "lastCheck": "2026-12-20T07:16:58.609Z",
   "lastError": "HTTP 404, erwartet 200",
-  "issueAuto": false
+  "issueAuto": true
  },
  "account": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
+  "status": "down",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 2,
+  "issue": 6,
+  "lastCheck": "2026-12-20T07:16:58.609Z",
   "lastError": "HTTP 404, erwartet 200",
-  "issueAuto": false
+  "issueAuto": true
  },
  "login": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 2,
+  "issue": 7,
+  "lastCheck": "2026-12-20T07:16:58.609Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  },
  "verein-login": {
-  "status": "degraded",
-  "since": "2026-12-20T07:11:58.523Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-20T07:11:58.523Z",
-  "lastError": "HTTP 404, erwartet 303"
+  "status": "down",
+  "since": "2026-12-20T07:16:58.609Z",
+  "failures": 2,
+  "issue": 5,
+  "lastCheck": "2026-12-20T07:16:58.609Z",
+  "lastError": "HTTP 404, erwartet 303",
+  "issueAuto": true
  }
 }
