@@ -4,50 +4,50 @@
   "since": "2026-12-20T03:56:57.682Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
+  "lastCheck": "2026-12-20T04:21:57.434Z",
   "lastError": ""
  },
  "web-app": {
-  "status": "degraded",
-  "since": "2026-12-20T04:16:58.180Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T04:21:57.434Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-20T04:21:57.434Z",
+  "lastError": "",
   "issueAuto": false
  },
  "api": {
-  "status": "degraded",
-  "since": "2026-12-20T04:16:58.180Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T04:21:57.434Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T04:21:57.434Z",
+  "lastError": ""
  },
  "mobile": {
-  "status": "degraded",
-  "since": "2026-12-20T04:16:58.180Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T04:21:57.434Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "lastCheck": "2026-12-20T04:21:57.434Z",
+  "lastError": ""
  },
  "verein": {
-  "status": "degraded",
-  "since": "2026-12-20T04:16:58.180Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T04:21:57.434Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-20T04:21:57.434Z",
+  "lastError": "",
   "issueAuto": false
  },
  "account": {
-  "status": "degraded",
-  "since": "2026-12-20T04:16:58.180Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-20T04:21:57.434Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-20T04:21:57.434Z",
+  "lastError": "",
   "issueAuto": false
  },
  "login": {
@@ -55,7 +55,7 @@
   "since": "2026-12-14T13:16:47.757Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
+  "lastCheck": "2026-12-20T04:21:57.434Z",
   "lastError": ""
  },
  "verein-login": {
@@ -63,7 +63,7 @@
   "since": "2026-12-20T03:56:57.682Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-20T04:16:58.180Z",
+  "lastCheck": "2026-12-20T04:21:57.434Z",
   "lastError": ""
  }
 }
