@@ -1,6 +1,78 @@
 {
  "incidents": [
   {
+   "number": 7,
+   "title": "Störung: Anmeldung (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "login"
+   ],
+   "env": "dev",
+   "state": "open",
+   "createdAt": "2026-12-20T07:17:26Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-20T07:17:26Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/7",
+   "body": "**Anmeldung** ist seit 20.12.2026, 08:16:58 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 6,
+   "title": "Störung: Konto (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "account"
+   ],
+   "env": "dev",
+   "state": "open",
+   "createdAt": "2026-12-20T07:17:25Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-20T07:17:25Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/6",
+   "body": "**Konto** ist seit 20.12.2026, 08:16:58 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 5,
+   "title": "Störung: Anmeldung NEXverein (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "verein-login"
+   ],
+   "env": "dev",
+   "state": "open",
+   "createdAt": "2026-12-20T07:17:25Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-20T07:17:25Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/5",
+   "body": "**Anmeldung NEXverein** ist seit 20.12.2026, 08:16:58 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 303\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 4,
+   "title": "Störung: Vereinsverwaltung (Staging)",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "verein"
+   ],
+   "env": "dev",
+   "state": "open",
+   "createdAt": "2026-12-20T07:17:24Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-20T07:17:24Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/4",
+   "body": "**Vereinsverwaltung** ist seit 20.12.2026, 08:16:58 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
    "number": 3,
    "title": "Störung: Konto (Staging)",
    "kind": "incident",
