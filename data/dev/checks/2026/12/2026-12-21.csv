@@ -2223,3 +2223,11 @@ time,component,status,http,ms,error
 2026-12-21T21:49:57.238Z,verein-login,up,303,600,
 2026-12-21T21:49:57.238Z,account,down,200,594,unerwartete Antwort
 2026-12-21T21:49:57.238Z,login,up,200,512,
+2026-12-21T21:54:56.604Z,website,up,200,1047,
+2026-12-21T21:54:56.604Z,web-app,down,200,869,unerwartete Antwort
+2026-12-21T21:54:56.604Z,api,up,200,341,
+2026-12-21T21:54:56.604Z,mobile,up,200,214,
+2026-12-21T21:54:56.604Z,verein,down,200,678,unerwartete Antwort
+2026-12-21T21:54:56.604Z,verein-login,up,303,696,
+2026-12-21T21:54:56.604Z,account,down,200,597,unerwartete Antwort
+2026-12-21T21:54:56.604Z,login,up,200,734,
