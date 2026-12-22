@@ -5,7 +5,7 @@
  "environment": "prod",
  "environmentLabel": "Live",
  "notice": "",
- "generatedAt": "2026-12-22T17:21:55.387Z",
+ "generatedAt": "2026-12-22T17:26:55.385Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T17:21:55.387Z",
+     "lastCheck": "2026-12-22T17:26:55.385Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,10 +740,10 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
-       "avgMs": 987
+       "avgMs": 985
       }
      ],
      "recent": [
@@ -1651,6 +1651,11 @@
        1797960115387,
        670,
        "u"
+      ],
+      [
+       1797960415385,
+       643,
+       "u"
       ]
      ]
     },
@@ -1660,7 +1665,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T17:21:55.387Z",
+     "lastCheck": "2026-12-22T17:26:55.385Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2382,7 +2387,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 197
@@ -3293,6 +3298,11 @@
        1797960115387,
        138,
        "u"
+      ],
+      [
+       1797960415385,
+       171,
+       "u"
       ]
      ]
     },
@@ -3302,7 +3312,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T17:21:55.387Z",
+     "lastCheck": "2026-12-22T17:26:55.385Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -4024,7 +4034,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 611
@@ -4935,6 +4945,11 @@
        1797960115387,
        587,
        "u"
+      ],
+      [
+       1797960415385,
+       539,
+       "u"
       ]
      ]
     },
@@ -4944,7 +4959,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T17:21:55.387Z",
+     "lastCheck": "2026-12-22T17:26:55.385Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -5666,7 +5681,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 194
@@ -6577,6 +6592,11 @@
        1797960115387,
        136,
        "u"
+      ],
+      [
+       1797960415385,
+       138,
+       "u"
       ]
      ]
     }
@@ -6592,7 +6612,7 @@
      "description": "Gemeinsames Konto für alle NEX-Produkte",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-22T17:21:55.387Z",
+     "lastCheck": "2026-12-22T17:26:55.385Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -7314,7 +7334,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
        "avgMs": 596
@@ -8225,6 +8245,11 @@
        1797960115387,
        398,
        "u"
+      ],
+      [
+       1797960415385,
+       434,
+       "u"
       ]
      ]
     },
@@ -8234,7 +8259,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-22T17:21:55.387Z",
+     "lastCheck": "2026-12-22T17:26:55.385Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -8956,10 +8981,10 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 181,
+       "n": 182,
        "down": 0,
        "degraded": 0,
-       "avgMs": 603
+       "avgMs": 602
       }
      ],
      "recent": [
@@ -9866,6 +9891,11 @@
       [
        1797960115387,
        333,
+       "u"
+      ],
+      [
+       1797960415385,
+       487,
        "u"
       ]
      ]
