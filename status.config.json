@@ -4,7 +4,7 @@
   "timezone": "Europe/Berlin",
   "historyDays": 90,
   "downAfterFailures": 2,
-  "environment": "dev",
+  "environment": "prod",
   "environments": {
     "dev": {
       "label": "Staging",
@@ -21,7 +21,7 @@
       "hosts": {
         "tickets": "nex-tickets.de",
         "verein": null,
-        "account": null
+        "account": "account.nex-products.de"
       }
     }
   },

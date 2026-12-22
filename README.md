@@ -32,11 +32,9 @@ Alles läuft auf kostenlosen GitHub-Runnern; dafür muss das Repo öffentlich se
 
 ## Umgebung (dev → prod)
 
-`status.config.json` → `"environment"` legt fest, welche Umgebung die Seite prüft. Zurzeit `dev` (Staging, neuester Stand), denn prod läuft noch auf v1.91.0 und hat weder NEXverein noch das NEX-Konto. Solange nicht `prod` eingestellt ist, zeigt die Seite einen Hinweis „Testbetrieb“.
+`status.config.json` → `"environment"` legt fest, welche Umgebung die Seite prüft. Seit 22.12.2026 `prod` (Live). Mit `dev` prüft sie Staging und zeigt den Hinweis „Testbetrieb“.
 
-Umstellen, sobald prod ausgerollt ist:
-1. Unter `environments.prod.hosts` `verein` und `account` eintragen (`nex-verein.de`, `account.nex-products.de`).
-2. `"environment": "prod"` setzen, committen.
+NEXverein ist auf prod noch nicht erreichbar (`nex-verein.de` ohne DNS-Eintrag), darum steht `environments.prod.hosts.verein` auf `null`; die Seite führt die Komponenten dann als geplant. Sobald NEXverein live ist: `"verein": "nex-verein.de"` eintragen, committen.
 
 Messungen, Tageswerte und Zustand liegen je Umgebung unter `data/<env>/`. Der Wechsel beginnt also einen sauberen Verlauf, und der dev-Verlauf bleibt erhalten. Automatische Issues tragen `env:<env>`; Meldungen ohne `env:`-Label gelten für die gerade geprüfte Umgebung. `data/prod/` enthält schon die ersten Messungen gegen prod vom 14.12.
 
