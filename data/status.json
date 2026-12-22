@@ -5,7 +5,7 @@
  "environment": "prod",
  "environmentLabel": "Live",
  "notice": "",
- "generatedAt": "2026-12-22T20:16:55.864Z",
+ "generatedAt": "2026-12-22T20:21:55.680Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-22T18:36:55.930Z",
-     "lastCheck": "2026-12-22T20:16:55.864Z",
+     "lastCheck": "2026-12-22T20:21:55.680Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,7 +740,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 216,
+       "n": 217,
        "down": 0,
        "degraded": 1,
        "avgMs": 987
@@ -1826,6 +1826,11 @@
        1797970615864,
        1016,
        "u"
+      ],
+      [
+       1797970915680,
+       891,
+       "u"
       ]
      ]
     },
@@ -1835,7 +1840,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T20:16:55.864Z",
+     "lastCheck": "2026-12-22T20:21:55.680Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2557,7 +2562,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 216,
+       "n": 217,
        "down": 0,
        "degraded": 0,
        "avgMs": 194
@@ -3643,6 +3648,11 @@
        1797970615864,
        173,
        "u"
+      ],
+      [
+       1797970915680,
+       206,
+       "u"
       ]
      ]
     },
@@ -3652,7 +3662,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T20:16:55.864Z",
+     "lastCheck": "2026-12-22T20:21:55.680Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -4374,10 +4384,10 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 216,
+       "n": 217,
        "down": 0,
        "degraded": 0,
-       "avgMs": 613
+       "avgMs": 616
       }
      ],
      "recent": [
@@ -5460,6 +5470,11 @@
        1797970615864,
        474,
        "u"
+      ],
+      [
+       1797970915680,
+       1242,
+       "u"
       ]
      ]
     },
@@ -5469,7 +5484,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T20:16:55.864Z",
+     "lastCheck": "2026-12-22T20:21:55.680Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -6191,7 +6206,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 216,
+       "n": 217,
        "down": 0,
        "degraded": 0,
        "avgMs": 190
@@ -7277,6 +7292,11 @@
        1797970615864,
        143,
        "u"
+      ],
+      [
+       1797970915680,
+       210,
+       "u"
       ]
      ]
     }
@@ -7292,7 +7312,7 @@
      "description": "Gemeinsames Konto für alle NEX-Produkte",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-22T20:16:55.864Z",
+     "lastCheck": "2026-12-22T20:21:55.680Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -8014,7 +8034,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 216,
+       "n": 217,
        "down": 0,
        "degraded": 0,
        "avgMs": 578
@@ -9100,6 +9120,11 @@
        1797970615864,
        392,
        "u"
+      ],
+      [
+       1797970915680,
+       489,
+       "u"
       ]
      ]
     },
@@ -9109,7 +9134,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-22T20:16:55.864Z",
+     "lastCheck": "2026-12-22T20:21:55.680Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -9831,7 +9856,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 216,
+       "n": 217,
        "down": 0,
        "degraded": 0,
        "avgMs": 576
@@ -10916,6 +10941,11 @@
       [
        1797970615864,
        432,
+       "u"
+      ],
+      [
+       1797970915680,
+       372,
        "u"
       ]
      ]
