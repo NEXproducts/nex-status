@@ -5,7 +5,7 @@
  "environment": "prod",
  "environmentLabel": "Live",
  "notice": "",
- "generatedAt": "2026-12-22T14:56:34.073Z",
+ "generatedAt": "2026-12-22T15:01:33.619Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T14:56:34.073Z",
+     "lastCheck": "2026-12-22T15:01:33.619Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,10 +740,10 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 151,
+       "n": 152,
        "down": 0,
        "degraded": 0,
-       "avgMs": 998
+       "avgMs": 999
       }
      ],
      "recent": [
@@ -1501,6 +1501,11 @@
        1797951394073,
        856,
        "u"
+      ],
+      [
+       1797951693619,
+       1070,
+       "u"
       ]
      ]
     },
@@ -1510,7 +1515,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T14:56:34.073Z",
+     "lastCheck": "2026-12-22T15:01:33.619Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2232,7 +2237,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 151,
+       "n": 152,
        "down": 0,
        "degraded": 0,
        "avgMs": 200
@@ -2993,6 +2998,11 @@
        1797951394073,
        180,
        "u"
+      ],
+      [
+       1797951693619,
+       178,
+       "u"
       ]
      ]
     },
@@ -3002,7 +3012,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T14:56:34.073Z",
+     "lastCheck": "2026-12-22T15:01:33.619Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -3724,7 +3734,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 151,
+       "n": 152,
        "down": 0,
        "degraded": 0,
        "avgMs": 588
@@ -4485,6 +4495,11 @@
        1797951394073,
        702,
        "u"
+      ],
+      [
+       1797951693619,
+       719,
+       "u"
       ]
      ]
     },
@@ -4494,7 +4509,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-22T14:56:34.073Z",
+     "lastCheck": "2026-12-22T15:01:33.619Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -5216,7 +5231,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 151,
+       "n": 152,
        "down": 0,
        "degraded": 0,
        "avgMs": 198
@@ -5977,6 +5992,11 @@
        1797951394073,
        224,
        "u"
+      ],
+      [
+       1797951693619,
+       197,
+       "u"
       ]
      ]
     }
@@ -5992,7 +6012,7 @@
      "description": "Gemeinsames Konto für alle NEX-Produkte",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-22T14:56:34.073Z",
+     "lastCheck": "2026-12-22T15:01:33.619Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -6714,7 +6734,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 151,
+       "n": 152,
        "down": 0,
        "degraded": 0,
        "avgMs": 596
@@ -7475,6 +7495,11 @@
        1797951394073,
        565,
        "u"
+      ],
+      [
+       1797951693619,
+       594,
+       "u"
       ]
      ]
     },
@@ -7484,7 +7509,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-22T14:56:34.073Z",
+     "lastCheck": "2026-12-22T15:01:33.619Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -8206,7 +8231,7 @@
       {
        "date": "2026-12-22",
        "level": "up",
-       "n": 151,
+       "n": 152,
        "down": 0,
        "degraded": 0,
        "avgMs": 604
@@ -8966,6 +8991,11 @@
       [
        1797951394073,
        589,
+       "u"
+      ],
+      [
+       1797951693619,
+       653,
        "u"
       ]
      ]
