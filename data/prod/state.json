@@ -4,7 +4,7 @@
   "since": "2026-12-22T18:36:55.930Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-23T10:38:01.675Z",
+  "lastCheck": "2026-12-23T10:43:02.042Z",
   "lastError": ""
  },
  "web-app": {
@@ -12,23 +12,23 @@
   "since": "2026-12-14T13:00:15.607Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-23T10:38:01.675Z",
+  "lastCheck": "2026-12-23T10:43:02.042Z",
   "lastError": ""
  },
  "api": {
-  "status": "up",
-  "since": "2026-12-14T13:00:15.607Z",
+  "status": "degraded",
+  "since": "2026-12-23T10:43:02.042Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-23T10:38:01.675Z",
-  "lastError": ""
+  "lastCheck": "2026-12-23T10:43:02.042Z",
+  "lastError": "langsam (6123 ms)"
  },
  "mobile": {
   "status": "up",
   "since": "2026-12-14T13:00:15.607Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-23T10:38:01.675Z",
+  "lastCheck": "2026-12-23T10:43:02.042Z",
   "lastError": ""
  },
  "demo": {
@@ -44,7 +44,7 @@
   "since": "2026-12-22T02:35:40.637Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-23T10:38:01.675Z",
+  "lastCheck": "2026-12-23T10:43:02.042Z",
   "lastError": ""
  },
  "login": {
@@ -52,7 +52,7 @@
   "since": "2026-12-22T02:35:40.637Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-23T10:38:01.675Z",
+  "lastCheck": "2026-12-23T10:43:02.042Z",
   "lastError": ""
  }
 }
