@@ -5,7 +5,7 @@
  "environment": "prod",
  "environmentLabel": "Live",
  "notice": "",
- "generatedAt": "2026-12-23T00:17:14.020Z",
+ "generatedAt": "2026-12-23T00:22:13.653Z",
  "overall": "up",
  "groups": [
   {
@@ -18,7 +18,7 @@
      "description": "Startseite und Veranstaltungsseiten",
      "status": "up",
      "since": "2026-12-22T18:36:55.930Z",
-     "lastCheck": "2026-12-23T00:17:14.020Z",
+     "lastCheck": "2026-12-23T00:22:13.653Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -740,10 +740,10 @@
       {
        "date": "2026-12-23",
        "level": "up",
-       "n": 16,
+       "n": 17,
        "down": 0,
        "degraded": 0,
-       "avgMs": 1040
+       "avgMs": 1034
       }
      ],
      "recent": [
@@ -2071,6 +2071,11 @@
        1797985034020,
        1087,
        "u"
+      ],
+      [
+       1797985333653,
+       947,
+       "u"
       ]
      ]
     },
@@ -2080,7 +2085,7 @@
      "description": "Web-App für Ticketkauf und Verwaltung",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-23T00:17:14.020Z",
+     "lastCheck": "2026-12-23T00:22:13.653Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -2802,10 +2807,10 @@
       {
        "date": "2026-12-23",
        "level": "up",
-       "n": 16,
+       "n": 17,
        "down": 0,
        "degraded": 0,
-       "avgMs": 237
+       "avgMs": 234
       }
      ],
      "recent": [
@@ -4133,6 +4138,11 @@
        1797985034020,
        265,
        "u"
+      ],
+      [
+       1797985333653,
+       178,
+       "u"
       ]
      ]
     },
@@ -4142,7 +4152,7 @@
      "description": "Backend mit Datenbankzugriff (Bestellungen, Tickets, Einlass)",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-23T00:17:14.020Z",
+     "lastCheck": "2026-12-23T00:22:13.653Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -4864,10 +4874,10 @@
       {
        "date": "2026-12-23",
        "level": "up",
-       "n": 16,
+       "n": 17,
        "down": 0,
        "degraded": 0,
-       "avgMs": 751
+       "avgMs": 759
       }
      ],
      "recent": [
@@ -6195,6 +6205,11 @@
        1797985034020,
        934,
        "u"
+      ],
+      [
+       1797985333653,
+       878,
+       "u"
       ]
      ]
     },
@@ -6204,7 +6219,7 @@
      "description": "Konfiguration und Anmeldung für die App",
      "status": "up",
      "since": "2026-12-14T13:00:15.607Z",
-     "lastCheck": "2026-12-23T00:17:14.020Z",
+     "lastCheck": "2026-12-23T00:22:13.653Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -6926,7 +6941,7 @@
       {
        "date": "2026-12-23",
        "level": "up",
-       "n": 16,
+       "n": 17,
        "down": 0,
        "degraded": 0,
        "avgMs": 204
@@ -8257,6 +8272,11 @@
        1797985034020,
        198,
        "u"
+      ],
+      [
+       1797985333653,
+       201,
+       "u"
       ]
      ]
     }
@@ -8272,7 +8292,7 @@
      "description": "Gemeinsames Konto für alle NEX-Produkte",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-23T00:17:14.020Z",
+     "lastCheck": "2026-12-23T00:22:13.653Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -8994,10 +9014,10 @@
       {
        "date": "2026-12-23",
        "level": "up",
-       "n": 16,
+       "n": 17,
        "down": 0,
        "degraded": 0,
-       "avgMs": 652
+       "avgMs": 645
       }
      ],
      "recent": [
@@ -10325,6 +10345,11 @@
        1797985034020,
        794,
        "u"
+      ],
+      [
+       1797985333653,
+       528,
+       "u"
       ]
      ]
     },
@@ -10334,7 +10359,7 @@
      "description": "Login für Web, App und Scanner",
      "status": "up",
      "since": "2026-12-22T02:35:40.637Z",
-     "lastCheck": "2026-12-23T00:17:14.020Z",
+     "lastCheck": "2026-12-23T00:22:13.653Z",
      "uptime": {
       "day": 1,
       "d30": 1,
@@ -11056,10 +11081,10 @@
       {
        "date": "2026-12-23",
        "level": "up",
-       "n": 16,
+       "n": 17,
        "down": 0,
        "degraded": 0,
-       "avgMs": 646
+       "avgMs": 637
       }
      ],
      "recent": [
@@ -12386,6 +12411,11 @@
       [
        1797985034020,
        638,
+       "u"
+      ],
+      [
+       1797985333653,
+       495,
        "u"
       ]
      ]
