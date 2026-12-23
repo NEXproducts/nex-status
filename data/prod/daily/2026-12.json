@@ -157,5 +157,61 @@
    "msN": 292,
    "msMax": 1813
   }
+ },
+ "2026-12-24": {
+  "website": {
+   "n": 1,
+   "up": 1,
+   "degraded": 0,
+   "down": 0,
+   "msSum": 1063,
+   "msN": 1,
+   "msMax": 1063
+  },
+  "web-app": {
+   "n": 1,
+   "up": 1,
+   "degraded": 0,
+   "down": 0,
+   "msSum": 186,
+   "msN": 1,
+   "msMax": 186
+  },
+  "api": {
+   "n": 1,
+   "up": 1,
+   "degraded": 0,
+   "down": 0,
+   "msSum": 1020,
+   "msN": 1,
+   "msMax": 1020
+  },
+  "mobile": {
+   "n": 1,
+   "up": 1,
+   "degraded": 0,
+   "down": 0,
+   "msSum": 198,
+   "msN": 1,
+   "msMax": 198
+  },
+  "account": {
+   "n": 1,
+   "up": 1,
+   "degraded": 0,
+   "down": 0,
+   "msSum": 657,
+   "msN": 1,
+   "msMax": 657
+  },
+  "login": {
+   "n": 1,
+   "up": 1,
+   "degraded": 0,
+   "down": 0,
+   "msSum": 464,
+   "msN": 1,
+   "msMax": 464
+  }
  }
 }
