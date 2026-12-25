@@ -164,8 +164,13 @@ function renderDial() {
     return `${(C + r * Math.cos(rad)).toFixed(1)},${(C + r * Math.sin(rad)).toFixed(1)}`;
   };
   const arc = (r, a0, a1) => {
-    const span = Math.min(a1 - a0, 359.9);
-    return `M${pt(r, a0)}A${r},${r} 0 ${span > 180 ? 1 : 0} 1 ${pt(r, a0 + span)}`;
+    // Achtung: in Stücken von höchstens 90°. Bei einem fast vollen Kreis liegen
+    // Anfang und Ende dicht beieinander, und der Browser rechnet die Mitte aus
+    // diesen gerundeten Punkten: der Ring rutscht dann sichtbar aus der Mitte.
+    const span = Math.min(a1 - a0, 359.9), k = Math.max(1, Math.ceil(span / 90));
+    let d = `M${pt(r, a0)}`;
+    for (let i = 1; i <= k; i++) d += `A${r},${r} 0 0 1 ${pt(r, a0 + (span * i) / k)}`;
+    return d;
   };
   const rings = comps.map((c, i) => {
     const r = +(R0 - i * step).toFixed(1);
