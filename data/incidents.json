@@ -1,6 +1,114 @@
 {
  "incidents": [
   {
+   "number": 20,
+   "title": "Störung: Anmeldung",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "login"
+   ],
+   "env": "prod",
+   "state": "open",
+   "createdAt": "2026-12-26T03:37:36Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-26T03:37:36Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/20",
+   "body": "**Anmeldung** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 19,
+   "title": "Störung: Konto",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "account"
+   ],
+   "env": "prod",
+   "state": "open",
+   "createdAt": "2026-12-26T03:37:35Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-26T03:37:35Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/19",
+   "body": "**Konto** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 18,
+   "title": "Störung: Mobile App & Scanner",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "mobile"
+   ],
+   "env": "prod",
+   "state": "open",
+   "createdAt": "2026-12-26T03:37:35Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-26T03:37:35Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/18",
+   "body": "**Mobile App & Scanner** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 17,
+   "title": "Störung: API & Datenbank",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "api"
+   ],
+   "env": "prod",
+   "state": "open",
+   "createdAt": "2026-12-26T03:37:34Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-26T03:37:34Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/17",
+   "body": "**API & Datenbank** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 16,
+   "title": "Störung: Ticketshop & Veranstalterbereich",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "web-app"
+   ],
+   "env": "prod",
+   "state": "open",
+   "createdAt": "2026-12-26T03:37:34Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-26T03:37:34Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/16",
+   "body": "**Ticketshop & Veranstalterbereich** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
+   "number": 15,
+   "title": "Störung: Website",
+   "kind": "incident",
+   "severity": "major",
+   "auto": true,
+   "components": [
+    "website"
+   ],
+   "env": "prod",
+   "state": "open",
+   "createdAt": "2026-12-26T03:37:33Z",
+   "closedAt": null,
+   "updatedAt": "2026-12-26T03:37:33Z",
+   "url": "https://github.com/NEXproducts/nex-status/issues/15",
+   "body": "**Website** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
+   "updates": []
+  },
+  {
    "number": 14,
    "title": "Störung: Konto (Staging)",
    "kind": "incident",

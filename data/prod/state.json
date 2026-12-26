@@ -2,36 +2,36 @@
  "website": {
   "status": "down",
   "since": "2026-12-26T03:36:59.269Z",
-  "failures": 2,
+  "failures": 3,
   "issue": 15,
-  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastCheck": "2026-12-26T03:41:59.892Z",
   "lastError": "HTTP 404, erwartet 200",
   "issueAuto": true
  },
  "web-app": {
   "status": "down",
   "since": "2026-12-26T03:36:59.269Z",
-  "failures": 2,
+  "failures": 3,
   "issue": 16,
-  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastCheck": "2026-12-26T03:41:59.892Z",
   "lastError": "HTTP 404, erwartet 200",
   "issueAuto": true
  },
  "api": {
   "status": "down",
   "since": "2026-12-26T03:36:59.269Z",
-  "failures": 2,
+  "failures": 3,
   "issue": 17,
-  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastCheck": "2026-12-26T03:41:59.892Z",
   "lastError": "HTTP 404, erwartet 200",
   "issueAuto": true
  },
  "mobile": {
   "status": "down",
   "since": "2026-12-26T03:36:59.269Z",
-  "failures": 2,
+  "failures": 3,
   "issue": 18,
-  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastCheck": "2026-12-26T03:41:59.892Z",
   "lastError": "HTTP 404, erwartet 200",
   "issueAuto": true
  },
@@ -46,18 +46,18 @@
  "account": {
   "status": "down",
   "since": "2026-12-26T03:36:59.269Z",
-  "failures": 2,
+  "failures": 3,
   "issue": 19,
-  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastCheck": "2026-12-26T03:41:59.892Z",
   "lastError": "HTTP 404, erwartet 200",
   "issueAuto": true
  },
  "login": {
   "status": "down",
   "since": "2026-12-26T03:36:59.269Z",
-  "failures": 2,
+  "failures": 3,
   "issue": 20,
-  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastCheck": "2026-12-26T03:41:59.892Z",
   "lastError": "HTTP 404, erwartet 200",
   "issueAuto": true
  }
