@@ -10,13 +10,18 @@
     "login"
    ],
    "env": "prod",
-   "state": "open",
+   "state": "closed",
    "createdAt": "2026-12-26T03:37:36Z",
-   "closedAt": null,
-   "updatedAt": "2026-12-26T03:37:36Z",
+   "closedAt": "2026-12-26T03:47:08Z",
+   "updatedAt": "2026-12-26T03:47:08Z",
    "url": "https://github.com/NEXproducts/nex-status/issues/20",
    "body": "**Anmeldung** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
-   "updates": []
+   "updates": [
+    {
+     "at": "2026-12-26T03:47:08Z",
+     "body": "Behoben: **Anmeldung** antwortet wieder normal (26.12.2026, 04:47:08)."
+    }
+   ]
   },
   {
    "number": 19,
@@ -28,13 +33,18 @@
     "account"
    ],
    "env": "prod",
-   "state": "open",
+   "state": "closed",
    "createdAt": "2026-12-26T03:37:35Z",
-   "closedAt": null,
-   "updatedAt": "2026-12-26T03:37:35Z",
+   "closedAt": "2026-12-26T03:47:07Z",
+   "updatedAt": "2026-12-26T03:47:07Z",
    "url": "https://github.com/NEXproducts/nex-status/issues/19",
    "body": "**Konto** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
-   "updates": []
+   "updates": [
+    {
+     "at": "2026-12-26T03:47:07Z",
+     "body": "Behoben: **Konto** antwortet wieder normal (26.12.2026, 04:47:07)."
+    }
+   ]
   },
   {
    "number": 18,
@@ -46,13 +56,18 @@
     "mobile"
    ],
    "env": "prod",
-   "state": "open",
+   "state": "closed",
    "createdAt": "2026-12-26T03:37:35Z",
-   "closedAt": null,
-   "updatedAt": "2026-12-26T03:37:35Z",
+   "closedAt": "2026-12-26T03:47:06Z",
+   "updatedAt": "2026-12-26T03:47:06Z",
    "url": "https://github.com/NEXproducts/nex-status/issues/18",
    "body": "**Mobile App & Scanner** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
-   "updates": []
+   "updates": [
+    {
+     "at": "2026-12-26T03:47:05Z",
+     "body": "Behoben: **Mobile App & Scanner** antwortet wieder normal (26.12.2026, 04:47:05)."
+    }
+   ]
   },
   {
    "number": 17,
@@ -64,13 +79,18 @@
     "api"
    ],
    "env": "prod",
-   "state": "open",
+   "state": "closed",
    "createdAt": "2026-12-26T03:37:34Z",
-   "closedAt": null,
-   "updatedAt": "2026-12-26T03:37:34Z",
+   "closedAt": "2026-12-26T03:47:05Z",
+   "updatedAt": "2026-12-26T03:47:05Z",
    "url": "https://github.com/NEXproducts/nex-status/issues/17",
    "body": "**API & Datenbank** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
-   "updates": []
+   "updates": [
+    {
+     "at": "2026-12-26T03:47:04Z",
+     "body": "Behoben: **API & Datenbank** antwortet wieder normal (26.12.2026, 04:47:04)."
+    }
+   ]
   },
   {
    "number": 16,
@@ -82,13 +102,18 @@
     "web-app"
    ],
    "env": "prod",
-   "state": "open",
+   "state": "closed",
    "createdAt": "2026-12-26T03:37:34Z",
-   "closedAt": null,
-   "updatedAt": "2026-12-26T03:37:34Z",
+   "closedAt": "2026-12-26T03:47:03Z",
+   "updatedAt": "2026-12-26T03:47:03Z",
    "url": "https://github.com/NEXproducts/nex-status/issues/16",
    "body": "**Ticketshop & Veranstalterbereich** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
-   "updates": []
+   "updates": [
+    {
+     "at": "2026-12-26T03:47:03Z",
+     "body": "Behoben: **Ticketshop & Veranstalterbereich** antwortet wieder normal (26.12.2026, 04:47:03)."
+    }
+   ]
   },
   {
    "number": 15,
@@ -100,13 +125,18 @@
     "website"
    ],
    "env": "prod",
-   "state": "open",
+   "state": "closed",
    "createdAt": "2026-12-26T03:37:33Z",
-   "closedAt": null,
-   "updatedAt": "2026-12-26T03:37:33Z",
+   "closedAt": "2026-12-26T03:47:02Z",
+   "updatedAt": "2026-12-26T03:47:02Z",
    "url": "https://github.com/NEXproducts/nex-status/issues/15",
    "body": "**Website** ist seit 26.12.2026, 04:36:59 nicht erreichbar.\n\nFehler: HTTP 404, erwartet 200\n\nDieses Issue wurde automatisch angelegt und wird geschlossen, sobald die Prüfung wieder gelingt.\nUpdates für die Statusseite bitte als Kommentar schreiben.",
-   "updates": []
+   "updates": [
+    {
+     "at": "2026-12-26T03:47:02Z",
+     "body": "Behoben: **Website** antwortet wieder normal (26.12.2026, 04:47:01)."
+    }
+   ]
   },
   {
    "number": 14,
