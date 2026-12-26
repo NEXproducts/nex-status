@@ -1,35 +1,39 @@
 {
  "website": {
-  "status": "degraded",
-  "since": "2026-12-26T03:31:58.603Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-26T03:31:58.603Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-26T03:36:59.269Z",
+  "failures": 2,
+  "issue": 15,
+  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  },
  "web-app": {
-  "status": "degraded",
-  "since": "2026-12-26T03:31:58.603Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-26T03:31:58.603Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-26T03:36:59.269Z",
+  "failures": 2,
+  "issue": 16,
+  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  },
  "api": {
-  "status": "degraded",
-  "since": "2026-12-26T03:31:58.603Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-26T03:31:58.603Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-26T03:36:59.269Z",
+  "failures": 2,
+  "issue": 17,
+  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  },
  "mobile": {
-  "status": "degraded",
-  "since": "2026-12-26T03:31:58.603Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-26T03:31:58.603Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-26T03:36:59.269Z",
+  "failures": 2,
+  "issue": 18,
+  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  },
  "demo": {
   "status": "up",
@@ -40,19 +44,21 @@
   "lastError": ""
  },
  "account": {
-  "status": "degraded",
-  "since": "2026-12-26T03:31:58.603Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-26T03:31:58.603Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-26T03:36:59.269Z",
+  "failures": 2,
+  "issue": 19,
+  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  },
  "login": {
-  "status": "degraded",
-  "since": "2026-12-26T03:31:58.603Z",
-  "failures": 1,
-  "issue": null,
-  "lastCheck": "2026-12-26T03:31:58.603Z",
-  "lastError": "HTTP 404, erwartet 200"
+  "status": "down",
+  "since": "2026-12-26T03:36:59.269Z",
+  "failures": 2,
+  "issue": 20,
+  "lastCheck": "2026-12-26T03:36:59.269Z",
+  "lastError": "HTTP 404, erwartet 200",
+  "issueAuto": true
  }
 }
