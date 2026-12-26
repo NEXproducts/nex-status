@@ -329,3 +329,9 @@ time,component,status,http,ms,error
 2026-12-26T03:26:58.375Z,mobile,up,200,150,
 2026-12-26T03:26:58.375Z,account,up,200,471,
 2026-12-26T03:26:58.375Z,login,up,200,528,
+2026-12-26T03:31:58.603Z,website,down,404,296,"HTTP 404, erwartet 200"
+2026-12-26T03:31:58.603Z,web-app,down,404,157,"HTTP 404, erwartet 200"
+2026-12-26T03:31:58.603Z,api,down,404,161,"HTTP 404, erwartet 200"
+2026-12-26T03:31:58.603Z,mobile,down,404,155,"HTTP 404, erwartet 200"
+2026-12-26T03:31:58.603Z,account,down,404,507,"HTTP 404, erwartet 200"
+2026-12-26T03:31:58.603Z,login,down,404,426,"HTTP 404, erwartet 200"
