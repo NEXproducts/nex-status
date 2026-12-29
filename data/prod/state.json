@@ -1,11 +1,11 @@
 {
  "website": {
-  "status": "degraded",
-  "since": "2026-12-29T15:22:26.374Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-29T15:27:27.169Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-29T15:22:26.374Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-29T15:27:27.169Z",
+  "lastError": "",
   "issueAuto": false
  },
  "web-app": {
@@ -13,7 +13,7 @@
   "since": "2026-12-26T03:46:59.308Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-29T15:22:26.374Z",
+  "lastCheck": "2026-12-29T15:27:27.169Z",
   "lastError": "",
   "issueAuto": false
  },
@@ -22,7 +22,7 @@
   "since": "2026-12-26T03:46:59.308Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-29T15:22:26.374Z",
+  "lastCheck": "2026-12-29T15:27:27.169Z",
   "lastError": "",
   "issueAuto": false
  },
@@ -31,7 +31,7 @@
   "since": "2026-12-26T03:46:59.308Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-29T15:22:26.374Z",
+  "lastCheck": "2026-12-29T15:27:27.169Z",
   "lastError": "",
   "issueAuto": false
  },
@@ -44,12 +44,12 @@
   "lastError": ""
  },
  "account": {
-  "status": "degraded",
-  "since": "2026-12-29T15:22:26.374Z",
-  "failures": 1,
+  "status": "up",
+  "since": "2026-12-29T15:27:27.169Z",
+  "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-29T15:22:26.374Z",
-  "lastError": "HTTP 404, erwartet 200",
+  "lastCheck": "2026-12-29T15:27:27.169Z",
+  "lastError": "",
   "issueAuto": false
  },
  "login": {
@@ -57,7 +57,7 @@
   "since": "2026-12-26T03:46:59.308Z",
   "failures": 0,
   "issue": null,
-  "lastCheck": "2026-12-29T15:22:26.374Z",
+  "lastCheck": "2026-12-29T15:27:27.169Z",
   "lastError": "",
   "issueAuto": false
  }
