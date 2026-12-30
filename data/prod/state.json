@@ -1,38 +1,38 @@
 {
  "website": {
-  "status": "up",
-  "since": "2026-12-29T15:27:27.169Z",
-  "failures": 0,
+  "status": "degraded",
+  "since": "2026-12-30T14:43:41.807Z",
+  "failures": 1,
   "issue": null,
-  "lastCheck": "2026-12-30T14:38:41.840Z",
-  "lastError": "",
+  "lastCheck": "2026-12-30T14:43:41.807Z",
+  "lastError": "Timeout nach 15 s",
   "issueAuto": false
  },
  "web-app": {
-  "status": "up",
-  "since": "2026-12-26T03:46:59.308Z",
-  "failures": 0,
+  "status": "degraded",
+  "since": "2026-12-30T14:43:41.807Z",
+  "failures": 1,
   "issue": null,
-  "lastCheck": "2026-12-30T14:38:41.840Z",
-  "lastError": "",
+  "lastCheck": "2026-12-30T14:43:41.807Z",
+  "lastError": "Timeout nach 15 s",
   "issueAuto": false
  },
  "api": {
-  "status": "up",
-  "since": "2026-12-26T03:46:59.308Z",
-  "failures": 0,
+  "status": "degraded",
+  "since": "2026-12-30T14:43:41.807Z",
+  "failures": 1,
   "issue": null,
-  "lastCheck": "2026-12-30T14:38:41.840Z",
-  "lastError": "",
+  "lastCheck": "2026-12-30T14:43:41.807Z",
+  "lastError": "Timeout nach 15 s",
   "issueAuto": false
  },
  "mobile": {
-  "status": "up",
-  "since": "2026-12-26T03:46:59.308Z",
-  "failures": 0,
+  "status": "degraded",
+  "since": "2026-12-30T14:43:41.807Z",
+  "failures": 1,
   "issue": null,
-  "lastCheck": "2026-12-30T14:38:41.840Z",
-  "lastError": "",
+  "lastCheck": "2026-12-30T14:43:41.807Z",
+  "lastError": "Timeout nach 15 s",
   "issueAuto": false
  },
  "demo": {
@@ -44,21 +44,21 @@
   "lastError": ""
  },
  "account": {
-  "status": "up",
-  "since": "2026-12-29T15:27:27.169Z",
-  "failures": 0,
+  "status": "degraded",
+  "since": "2026-12-30T14:43:41.807Z",
+  "failures": 1,
   "issue": null,
-  "lastCheck": "2026-12-30T14:38:41.840Z",
-  "lastError": "",
+  "lastCheck": "2026-12-30T14:43:41.807Z",
+  "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "issueAuto": false
  },
  "login": {
-  "status": "up",
-  "since": "2026-12-26T03:46:59.308Z",
-  "failures": 0,
+  "status": "degraded",
+  "since": "2026-12-30T14:43:41.807Z",
+  "failures": 1,
   "issue": null,
-  "lastCheck": "2026-12-30T14:38:41.840Z",
-  "lastError": "",
+  "lastCheck": "2026-12-30T14:43:41.807Z",
+  "lastError": "UND_ERR_CONNECT_TIMEOUT",
   "issueAuto": false
  }
 }
